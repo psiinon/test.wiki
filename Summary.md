@@ -1,8 +1,4 @@
-<table>
-<tr>
-<th>Site</th><th>Score</th><th>Date</th>
-<tr>
-<td>https://www.example.com</td><td>FAIL:2</td><td>2016/06/06</td>
-<tr>
-<td>https://www.example2.com</td><td>FAIL:4</td><td>2016/06/02</td>
-</table>
+| Site | Score | Date |
+| --- | --- | --- |
+| https://www.example.com | [![https://raw.githubusercontent.com/wiki/psiinon/test/subdir/Raw-text-file.txt](https://raw.githubusercontent.com/wiki/psiinon/test/images/redsquare.jpg)![](https://raw.githubusercontent.com/wiki/psiinon/test/images/redsquare.jpg)](https://raw.githubusercontent.com/wiki/psiinon/test/subdir/Raw-text-file.txt) | 2016/06/06 |
+| https://www.example2.com | ![Hover over text, maybe?](https://raw.githubusercontent.com/wiki/psiinon/test/images/redsquare.jpg)![](https://raw.githubusercontent.com/wiki/psiinon/test/images/redsquare.jpg)![](https://raw.githubusercontent.com/wiki/psiinon/test/images/redsquare.jpg)![](https://raw.githubusercontent.com/wiki/psiinon/test/images/redsquare.jpg) | 2016/06/01 |
