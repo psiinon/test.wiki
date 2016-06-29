@@ -1,4 +1,4 @@
-== Is this a wiki file? ==
+## Is this a wiki file
 
 | Test | etc |
 | --- | --- |
