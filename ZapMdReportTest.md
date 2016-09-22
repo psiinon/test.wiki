@@ -19,7 +19,8 @@
   
   
   
-### High (Medium) : SQL Injection
+### SQL Injection
+##### High (Medium)
   
   
   
@@ -55,16 +56,15 @@ Instances: 1
 ### Reference
 <p>https://www.owasp.org/index.php/Top_10_2010-A1</p><p>https://www.owasp.org/index.php/SQL_Injection_Prevention_Cheat_Sheet</p>
   
-### CWE Id
-89
+#### CWE Id : 89
   
-### WASC Id
-19
+#### WASC Id : 19
 
   
   
   
-### High (Medium) : Cross Site Scripting (Reflected)
+### Cross Site Scripting (Reflected)
+##### High (Medium)
   
   
   
@@ -100,16 +100,15 @@ Instances: 1
 ### Reference
 <p>http://projects.webappsec.org/Cross-Site-Scripting</p><p>http://cwe.mitre.org/data/definitions/79.html</p>
   
-### CWE Id
-79
+#### CWE Id : 79
   
-### WASC Id
-8
+#### WASC Id : 8
 
   
   
   
-### Medium (Medium) : Format String Error
+### Format String Error
+##### Medium (Medium)
   
   
   
@@ -430,16 +429,15 @@ Instances: 35
 ### Reference
 <p>https://www.owasp.org/index.php/Format_string_attack</p>
   
-### CWE Id
-134
+#### CWE Id : 134
   
-### WASC Id
-6
+#### WASC Id : 6
 
   
   
   
-### Medium (Medium) : X-Frame-Options Header Not Set
+### X-Frame-Options Header Not Set
+##### Medium (Medium)
   
   
   
@@ -643,7 +641,8 @@ Instances: 62
   
   
   
-### Medium (Medium) : Buffer Overflow
+### Buffer Overflow
+##### Medium (Medium)
   
   
   
@@ -1144,16 +1143,15 @@ Instances: 36
 ### Reference
 <p>https://www.owasp.org/index.php/Buffer_overflow_attack</p>
   
-### CWE Id
-120
+#### CWE Id : 120
   
-### WASC Id
-7
+#### WASC Id : 7
 
   
   
   
-### Medium (Medium) : Example Passive Scanner: Denial of Service
+### Example Passive Scanner: Denial of Service
+##### Medium (Medium)
   
   
   
@@ -1282,7 +1280,8 @@ Instances: 12
   
   
   
-### Medium (Medium) : Application Error Disclosure
+### Application Error Disclosure
+##### Medium (Medium)
   
   
   
@@ -1315,16 +1314,15 @@ Instances: 1
 ### Reference
 <p></p>
   
-### CWE Id
-200
+#### CWE Id : 200
   
-### WASC Id
-13
+#### WASC Id : 13
 
   
   
   
-### Medium (Medium) : Insecure Component - Tomcat 7.0.32
+### Insecure Component - Tomcat 7.0.32
+##### Medium (Medium)
   
   
   
@@ -1381,13 +1379,13 @@ Instances: 3
 ### Reference
 <p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-2067</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4444</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0227</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4286</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0050</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0075</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4322</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4590</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0096</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0099</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0119</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-2071</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-0346</p><p></p>
   
-### CWE Id
-829
+#### CWE Id : 829
 
   
   
   
-### Medium (Low) : HTTP Parameter Override
+### HTTP Parameter Override
+##### Medium (Low)
   
   
   
@@ -1480,7 +1478,8 @@ Instances: 6
   
   
   
-### Low (Medium) : Web Browser XSS Protection Not Enabled
+### Web Browser XSS Protection Not Enabled
+##### Low (Medium)
   
   
   
@@ -1681,16 +1680,15 @@ Instances: 62
 ### Reference
 <p>https://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)_Prevention_Cheat_Sheet</p><p>https://blog.veracode.com/2014/03/guidelines-for-setting-security-headers/</p>
   
-### CWE Id
-933
+#### CWE Id : 933
   
-### WASC Id
-14
+#### WASC Id : 14
 
   
   
   
-### Low (Medium) : Content Security Policy (CSP) Header Not Set
+### Content Security Policy (CSP) Header Not Set
+##### Low (Medium)
   
   
   
@@ -1891,7 +1889,8 @@ Instances: 62
   
   
   
-### Low (Medium) : X-Content-Type-Options Header Missing
+### X-Content-Type-Options Header Missing
+##### Low (Medium)
   
   
   
@@ -2092,13 +2091,13 @@ Instances: 62
 ### Reference
 <p>http://msdn.microsoft.com/en-us/library/ie/gg622941%28v=vs.85%29.aspx</p><p>https://www.owasp.org/index.php/List_of_useful_HTTP_headers</p>
   
-### WASC Id
-15
+#### WASC Id : 15
 
   
   
   
-### Low (Medium) : Absence of Anti-CSRF Tokens
+### Absence of Anti-CSRF Tokens
+##### Low (Medium)
   
   
   
@@ -2419,13 +2418,13 @@ Instances: 67
 ### Reference
 <p>http://projects.webappsec.org/Cross-Site-Request-Forgery</p><p>http://cwe.mitre.org/data/definitions/352.html</p>
   
-### WASC Id
-9
+#### WASC Id : 9
 
   
   
   
-### Low (Medium) : Password Autocomplete in browser
+### Password Autocomplete in browser
+##### Low (Medium)
   
   
   
@@ -2533,13 +2532,13 @@ Instances: 6
 ### Reference
 <p>http://msdn.microsoft.com/library/default.asp?url=/workshop/author/forms/autocomplete_ovr.asp</p>
   
-### CWE Id
-525
+#### CWE Id : 525
 
   
   
   
-### Low (Medium) : Cookie set without HttpOnly flag
+### Cookie set without HttpOnly flag
+##### Low (Medium)
   
   
   
@@ -2857,13 +2856,13 @@ Instances: 52
 ### Reference
 <p>www.owasp.org/index.php/HttpOnly</p>
   
-### WASC Id
-13
+#### WASC Id : 13
 
   
   
   
-### Low (Medium) : Server Leaks Version Information via "Server" HTTP Response Header Field
+### Server Leaks Version Information via "Server" HTTP Response Header Field
+##### Low (Medium)
   
   
   
@@ -3121,16 +3120,15 @@ Instances: 62
 ### Reference
 <p>http://httpd.apache.org/docs/current/mod/core.html#servertokens</p><p>http://msdn.microsoft.com/en-us/library/ff648552.aspx#ht_urlscan_007</p><p>http://blogs.msdn.com/b/varunm/archive/2013/04/23/remove-unwanted-http-response-headers.aspx</p><p>http://www.troyhunt.com/2012/02/shhh-dont-let-your-response-headers.html</p>
   
-### CWE Id
-200
+#### CWE Id : 200
   
-### WASC Id
-13
+#### WASC Id : 13
 
   
   
   
-### Low (Low) : Hash Disclosure - MD4 / MD5
+### Hash Disclosure - MD4 / MD5
+##### Low (Low)
   
   
   
@@ -3451,16 +3449,15 @@ Instances: 112
 ### Reference
 <p>https://www.owasp.org/index.php/Top_10_2013-A6-Sensitive_Data_Exposure</p><p>http://projects.webappsec.org/w/page/13246936/Information%20Leakage</p><p>http://openwall.info/wiki/john/sample-hashes</p>
   
-### CWE Id
-200
+#### CWE Id : 200
   
-### WASC Id
-13
+#### WASC Id : 13
 
   
   
   
-### Informational (Medium) : Storable and Cacheable Content
+### Storable and Cacheable Content
+##### Informational (Medium)
   
   
   
@@ -3718,16 +3715,15 @@ Instances: 61
 ### Reference
 <p>https://tools.ietf.org/html/rfc7234</p><p>https://tools.ietf.org/html/rfc7231</p><p>http://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html (obsoleted by rfc7234)</p>
   
-### CWE Id
-524
+#### CWE Id : 524
   
-### WASC Id
-13
+#### WASC Id : 13
 
   
   
   
-### Informational (Medium) : Non-Storable Content
+### Non-Storable Content
+##### Informational (Medium)
   
   
   
@@ -3772,7 +3768,8 @@ Instances: 2
   
   
   
-### Informational (Low) : User Controllable HTML Element Attribute (Potential XSS)
+### User Controllable HTML Element Attribute (Potential XSS)
+##### Informational (Low)
   
   
   
