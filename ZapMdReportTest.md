@@ -19,7 +19,7 @@
   
   
   
-### High (Medium)SQL Injection
+### High (Medium) : SQL Injection
   
   
   
@@ -30,7 +30,7 @@
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -64,7 +64,7 @@ Instances: 1
   
   
   
-### High (Medium)Cross Site Scripting (Reflected)
+### High (Medium) : Cross Site Scripting (Reflected)
   
   
   
@@ -75,7 +75,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/search.jsp?q=%3C%2Ffont%3E%3Cscript%3Ealert%281%29%3B%3C%2Fscript%3E%3Cfont%3E`
+* URL: [http://localhost:8080/bodgeit/search.jsp?q=%3C%2Ffont%3E%3Cscript%3Ealert%281%29%3B%3C%2Fscript%3E%3Cfont%3E](http://localhost:8080/bodgeit/search.jsp?q=%3C%2Ffont%3E%3Cscript%3Ealert%281%29%3B%3C%2Fscript%3E%3Cfont%3E)
   
   
   * Method: `GET`
@@ -109,8 +109,7 @@ Instances: 1
   
   
   
-### Medium (Medium)Format String Error |
-  
+### Medium (Medium) : Format String Error
   
   
   
@@ -121,7 +120,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -136,7 +135,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -151,7 +150,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -166,7 +165,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -181,7 +180,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -196,7 +195,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -211,7 +210,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -226,7 +225,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -241,7 +240,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -256,7 +255,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -271,7 +270,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -286,7 +285,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -301,7 +300,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -316,7 +315,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -331,7 +330,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -346,7 +345,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -361,7 +360,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -376,7 +375,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -391,7 +390,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -406,7 +405,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -440,8 +439,7 @@ Instances: 35
   
   
   
-### Medium (Medium)X-Frame-Options Header Not Set |
-  
+### Medium (Medium) : X-Frame-Options Header Not Set
   
   
   
@@ -452,7 +450,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/style.css`
+* URL: [http://localhost:8080/bodgeit/style.css](http://localhost:8080/bodgeit/style.css)
   
   
   * Method: `GET`
@@ -461,7 +459,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=3`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=3](http://localhost:8080/bodgeit/product.jsp?prodid=3)
   
   
   * Method: `GET`
@@ -470,7 +468,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `GET`
@@ -479,7 +477,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=2`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=2](http://localhost:8080/bodgeit/product.jsp?prodid=2)
   
   
   * Method: `GET`
@@ -488,7 +486,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/sitemap.xml`
+* URL: [http://localhost:8080/sitemap.xml](http://localhost:8080/sitemap.xml)
   
   
   * Method: `GET`
@@ -497,7 +495,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=5`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=5](http://localhost:8080/bodgeit/product.jsp?prodid=5)
   
   
   * Method: `GET`
@@ -506,7 +504,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=1`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=1](http://localhost:8080/bodgeit/product.jsp?typeid=1)
   
   
   * Method: `GET`
@@ -515,7 +513,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=4`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=4](http://localhost:8080/bodgeit/product.jsp?prodid=4)
   
   
   * Method: `GET`
@@ -524,7 +522,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/about.jsp`
+* URL: [http://localhost:8080/bodgeit/about.jsp](http://localhost:8080/bodgeit/about.jsp)
   
   
   * Method: `GET`
@@ -533,7 +531,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=7`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=7](http://localhost:8080/bodgeit/product.jsp?prodid=7)
   
   
   * Method: `GET`
@@ -542,7 +540,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/search.jsp?q=ZAP`
+* URL: [http://localhost:8080/bodgeit/search.jsp?q=ZAP](http://localhost:8080/bodgeit/search.jsp?q=ZAP)
   
   
   * Method: `GET`
@@ -551,7 +549,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/search.jsp`
+* URL: [http://localhost:8080/bodgeit/search.jsp](http://localhost:8080/bodgeit/search.jsp)
   
   
   * Method: `GET`
@@ -560,7 +558,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp`
+* URL: [http://localhost:8080/bodgeit/contact.jsp](http://localhost:8080/bodgeit/contact.jsp)
   
   
   * Method: `GET`
@@ -569,7 +567,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `GET`
@@ -578,7 +576,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=6`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=6](http://localhost:8080/bodgeit/product.jsp?prodid=6)
   
   
   * Method: `GET`
@@ -587,7 +585,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/score.jsp`
+* URL: [http://localhost:8080/bodgeit/score.jsp](http://localhost:8080/bodgeit/score.jsp)
   
   
   * Method: `GET`
@@ -596,7 +594,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=9`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=9](http://localhost:8080/bodgeit/product.jsp?prodid=9)
   
   
   * Method: `GET`
@@ -605,7 +603,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=8`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=8](http://localhost:8080/bodgeit/product.jsp?prodid=8)
   
   
   * Method: `GET`
@@ -614,7 +612,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=6`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=6](http://localhost:8080/bodgeit/product.jsp?typeid=6)
   
   
   * Method: `GET`
@@ -623,7 +621,7 @@ Instances: 35
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=7`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=7](http://localhost:8080/bodgeit/product.jsp?typeid=7)
   
   
   * Method: `GET`
@@ -645,8 +643,7 @@ Instances: 62
   
   
   
-### Medium (Medium)Buffer Overflow |
-  
+### Medium (Medium) : Buffer Overflow
   
   
   
@@ -657,7 +654,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -681,7 +678,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -705,7 +702,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -729,7 +726,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -753,7 +750,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -777,7 +774,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -801,7 +798,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -825,7 +822,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -849,7 +846,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -873,7 +870,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -897,7 +894,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -921,7 +918,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -945,7 +942,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -969,7 +966,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -993,7 +990,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -1017,7 +1014,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -1041,7 +1038,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -1065,7 +1062,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -1089,7 +1086,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -1113,7 +1110,7 @@ Host: localhost:8080
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -1156,8 +1153,7 @@ Instances: 36
   
   
   
-### Medium (Medium)Example Passive Scanner: Denial of Service |
-  
+### Medium (Medium) : Example Passive Scanner: Denial of Service
   
   
   
@@ -1168,7 +1164,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=17`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=17](http://localhost:8080/bodgeit/product.jsp?prodid=17)
   
   
   * Method: `GET`
@@ -1177,7 +1173,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null)
   
   
   * Method: `GET`
@@ -1186,7 +1182,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=8`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=8](http://localhost:8080/bodgeit/product.jsp?prodid=8)
   
   
   * Method: `GET`
@@ -1195,7 +1191,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -1204,7 +1200,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/login.jsp`
+* URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `GET`
@@ -1213,7 +1209,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/login.jsp`
+* URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `POST`
@@ -1222,7 +1218,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=3`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=3](http://localhost:8080/bodgeit/product.jsp?typeid=3)
   
   
   * Method: `GET`
@@ -1231,7 +1227,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=5`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=5](http://localhost:8080/bodgeit/product.jsp?typeid=5)
   
   
   * Method: `GET`
@@ -1240,7 +1236,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=30`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
   * Method: `GET`
@@ -1249,7 +1245,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `GET`
@@ -1258,7 +1254,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null)
   
   
   * Method: `GET`
@@ -1267,7 +1263,7 @@ Instances: 36
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=26`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=26](http://localhost:8080/bodgeit/product.jsp?prodid=26)
   
   
   * Method: `GET`
@@ -1286,8 +1282,7 @@ Instances: 12
   
   
   
-### Medium (Medium)Application Error Disclosure |
-  
+### Medium (Medium) : Application Error Disclosure
   
   
   
@@ -1298,7 +1293,7 @@ Instances: 12
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -1329,8 +1324,7 @@ Instances: 1
   
   
   
-### Medium (Medium)Insecure Component - Tomcat 7.0.32 |
-  
+### Medium (Medium) : Insecure Component - Tomcat 7.0.32
   
   
   
@@ -1341,7 +1335,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/sitemap.xml`
+* URL: [http://localhost:8080/sitemap.xml](http://localhost:8080/sitemap.xml)
   
   
   * Method: `GET`
@@ -1353,7 +1347,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -1365,7 +1359,7 @@ Instances: 1
   
   
   
-* URL: `http://localhost:8080/robots.txt`
+* URL: [http://localhost:8080/robots.txt](http://localhost:8080/robots.txt)
   
   
   * Method: `GET`
@@ -1393,8 +1387,7 @@ Instances: 3
   
   
   
-### Medium (Low)HTTP Parameter Override |
-  
+### Medium (Low) : HTTP Parameter Override
   
   
   
@@ -1405,7 +1398,7 @@ Instances: 3
   
   
   
-* URL: `http://localhost:8080/bodgeit/login.jsp`
+* URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `GET`
@@ -1417,7 +1410,7 @@ Instances: 3
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `GET`
@@ -1429,7 +1422,7 @@ Instances: 3
   
   
   
-* URL: `http://localhost:8080/bodgeit/login.jsp`
+* URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `POST`
@@ -1441,7 +1434,7 @@ Instances: 3
   
   
   
-* URL: `http://localhost:8080/bodgeit/search.jsp`
+* URL: [http://localhost:8080/bodgeit/search.jsp](http://localhost:8080/bodgeit/search.jsp)
   
   
   * Method: `GET`
@@ -1453,7 +1446,7 @@ Instances: 3
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `POST`
@@ -1465,7 +1458,7 @@ Instances: 3
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `GET`
@@ -1487,8 +1480,7 @@ Instances: 6
   
   
   
-### Low (Medium)Web Browser XSS Protection Not Enabled |
-  
+### Low (Medium) : Web Browser XSS Protection Not Enabled
   
   
   
@@ -1499,7 +1491,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/robots.txt`
+* URL: [http://localhost:8080/robots.txt](http://localhost:8080/robots.txt)
   
   
   * Method: `GET`
@@ -1508,7 +1500,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp`
+* URL: [http://localhost:8080/bodgeit/contact.jsp](http://localhost:8080/bodgeit/contact.jsp)
   
   
   * Method: `GET`
@@ -1517,7 +1509,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=29`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=29](http://localhost:8080/bodgeit/product.jsp?prodid=29)
   
   
   * Method: `GET`
@@ -1526,7 +1518,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `GET`
@@ -1535,7 +1527,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/style.css`
+* URL: [http://localhost:8080/bodgeit/style.css](http://localhost:8080/bodgeit/style.css)
   
   
   * Method: `GET`
@@ -1544,7 +1536,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=27`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=27](http://localhost:8080/bodgeit/product.jsp?prodid=27)
   
   
   * Method: `GET`
@@ -1553,7 +1545,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/`
+* URL: [http://localhost:8080/bodgeit/](http://localhost:8080/bodgeit/)
   
   
   * Method: `GET`
@@ -1562,7 +1554,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=28`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=28](http://localhost:8080/bodgeit/product.jsp?prodid=28)
   
   
   * Method: `GET`
@@ -1571,7 +1563,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/js/util.js`
+* URL: [http://localhost:8080/bodgeit/js/util.js](http://localhost:8080/bodgeit/js/util.js)
   
   
   * Method: `GET`
@@ -1580,7 +1572,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -1589,7 +1581,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=30`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
   * Method: `GET`
@@ -1598,7 +1590,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/login.jsp`
+* URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `GET`
@@ -1607,7 +1599,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=20`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=20](http://localhost:8080/bodgeit/product.jsp?prodid=20)
   
   
   * Method: `GET`
@@ -1616,7 +1608,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=31`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=31](http://localhost:8080/bodgeit/product.jsp?prodid=31)
   
   
   * Method: `GET`
@@ -1625,7 +1617,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/login.jsp`
+* URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `POST`
@@ -1634,7 +1626,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=21`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=21](http://localhost:8080/bodgeit/product.jsp?prodid=21)
   
   
   * Method: `GET`
@@ -1643,7 +1635,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null)
   
   
   * Method: `GET`
@@ -1652,7 +1644,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=32`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=32](http://localhost:8080/bodgeit/product.jsp?prodid=32)
   
   
   * Method: `GET`
@@ -1661,7 +1653,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/about.jsp`
+* URL: [http://localhost:8080/bodgeit/about.jsp](http://localhost:8080/bodgeit/about.jsp)
   
   
   * Method: `GET`
@@ -1670,7 +1662,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=25`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=25](http://localhost:8080/bodgeit/product.jsp?prodid=25)
   
   
   * Method: `GET`
@@ -1698,8 +1690,7 @@ Instances: 62
   
   
   
-### Low (Medium)Content Security Policy (CSP) Header Not Set |
-  
+### Low (Medium) : Content Security Policy (CSP) Header Not Set
   
   
   
@@ -1710,7 +1701,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null)
   
   
   * Method: `GET`
@@ -1719,7 +1710,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.8888022663776384&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.8888022663776384&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.8888022663776384&comments&null)
   
   
   * Method: `GET`
@@ -1728,7 +1719,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/score.jsp`
+* URL: [http://localhost:8080/bodgeit/score.jsp](http://localhost:8080/bodgeit/score.jsp)
   
   
   * Method: `GET`
@@ -1737,7 +1728,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=32`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=32](http://localhost:8080/bodgeit/product.jsp?prodid=32)
   
   
   * Method: `GET`
@@ -1746,7 +1737,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -1755,7 +1746,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=31`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=31](http://localhost:8080/bodgeit/product.jsp?prodid=31)
   
   
   * Method: `GET`
@@ -1764,7 +1755,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/home.jsp`
+* URL: [http://localhost:8080/bodgeit/home.jsp](http://localhost:8080/bodgeit/home.jsp)
   
   
   * Method: `GET`
@@ -1773,7 +1764,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=30`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
   * Method: `GET`
@@ -1782,7 +1773,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `GET`
@@ -1791,7 +1782,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=21`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=21](http://localhost:8080/bodgeit/product.jsp?prodid=21)
   
   
   * Method: `GET`
@@ -1800,7 +1791,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=20`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=20](http://localhost:8080/bodgeit/product.jsp?prodid=20)
   
   
   * Method: `GET`
@@ -1809,7 +1800,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `GET`
@@ -1818,7 +1809,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=3`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=3](http://localhost:8080/bodgeit/product.jsp?typeid=3)
   
   
   * Method: `GET`
@@ -1827,7 +1818,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/search.jsp`
+* URL: [http://localhost:8080/bodgeit/search.jsp](http://localhost:8080/bodgeit/search.jsp)
   
   
   * Method: `GET`
@@ -1836,7 +1827,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -1845,7 +1836,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=4`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=4](http://localhost:8080/bodgeit/product.jsp?typeid=4)
   
   
   * Method: `GET`
@@ -1854,7 +1845,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=1`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=1](http://localhost:8080/bodgeit/product.jsp?typeid=1)
   
   
   * Method: `GET`
@@ -1863,7 +1854,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/style.css`
+* URL: [http://localhost:8080/bodgeit/style.css](http://localhost:8080/bodgeit/style.css)
   
   
   * Method: `GET`
@@ -1872,7 +1863,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/sitemap.xml`
+* URL: [http://localhost:8080/sitemap.xml](http://localhost:8080/sitemap.xml)
   
   
   * Method: `GET`
@@ -1881,7 +1872,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=2`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=2](http://localhost:8080/bodgeit/product.jsp?typeid=2)
   
   
   * Method: `GET`
@@ -1900,8 +1891,7 @@ Instances: 62
   
   
   
-### Low (Medium)X-Content-Type-Options Header Missing |
-  
+### Low (Medium) : X-Content-Type-Options Header Missing
   
   
   
@@ -1912,7 +1902,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/style.css`
+* URL: [http://localhost:8080/bodgeit/style.css](http://localhost:8080/bodgeit/style.css)
   
   
   * Method: `GET`
@@ -1921,7 +1911,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/about.jsp`
+* URL: [http://localhost:8080/bodgeit/about.jsp](http://localhost:8080/bodgeit/about.jsp)
   
   
   * Method: `GET`
@@ -1930,7 +1920,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null)
   
   
   * Method: `GET`
@@ -1939,7 +1929,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.8888022663776384&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.8888022663776384&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.8888022663776384&comments&null)
   
   
   * Method: `GET`
@@ -1948,7 +1938,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/login.jsp`
+* URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `GET`
@@ -1957,7 +1947,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/search.jsp`
+* URL: [http://localhost:8080/bodgeit/search.jsp](http://localhost:8080/bodgeit/search.jsp)
   
   
   * Method: `GET`
@@ -1966,7 +1956,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=1`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=1](http://localhost:8080/bodgeit/product.jsp?typeid=1)
   
   
   * Method: `GET`
@@ -1975,7 +1965,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp`
+* URL: [http://localhost:8080/bodgeit/contact.jsp](http://localhost:8080/bodgeit/contact.jsp)
   
   
   * Method: `GET`
@@ -1984,7 +1974,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `GET`
@@ -1993,7 +1983,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=2`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=2](http://localhost:8080/bodgeit/product.jsp?typeid=2)
   
   
   * Method: `GET`
@@ -2002,7 +1992,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=3`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=3](http://localhost:8080/bodgeit/product.jsp?typeid=3)
   
   
   * Method: `GET`
@@ -2011,7 +2001,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=4`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=4](http://localhost:8080/bodgeit/product.jsp?typeid=4)
   
   
   * Method: `GET`
@@ -2020,7 +2010,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=19`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=19](http://localhost:8080/bodgeit/product.jsp?prodid=19)
   
   
   * Method: `GET`
@@ -2029,7 +2019,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `GET`
@@ -2038,7 +2028,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=5`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=5](http://localhost:8080/bodgeit/product.jsp?typeid=5)
   
   
   * Method: `GET`
@@ -2047,7 +2037,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/sitemap.xml`
+* URL: [http://localhost:8080/sitemap.xml](http://localhost:8080/sitemap.xml)
   
   
   * Method: `GET`
@@ -2056,7 +2046,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=6`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=6](http://localhost:8080/bodgeit/product.jsp?typeid=6)
   
   
   * Method: `GET`
@@ -2065,7 +2055,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=7`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=7](http://localhost:8080/bodgeit/product.jsp?typeid=7)
   
   
   * Method: `GET`
@@ -2074,7 +2064,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=23`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=23](http://localhost:8080/bodgeit/product.jsp?prodid=23)
   
   
   * Method: `GET`
@@ -2083,7 +2073,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=13`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=13](http://localhost:8080/bodgeit/product.jsp?prodid=13)
   
   
   * Method: `GET`
@@ -2108,8 +2098,7 @@ Instances: 62
   
   
   
-### Low (Medium)Absence of Anti-CSRF Tokens |
-  
+### Low (Medium) : Absence of Anti-CSRF Tokens
   
   
   
@@ -2120,7 +2109,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=9`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=9](http://localhost:8080/bodgeit/product.jsp?prodid=9)
   
   
   * Method: `GET`
@@ -2135,7 +2124,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2150,7 +2139,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2165,7 +2154,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=8`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=8](http://localhost:8080/bodgeit/product.jsp?prodid=8)
   
   
   * Method: `GET`
@@ -2180,7 +2169,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `POST`
@@ -2195,7 +2184,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=7`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=7](http://localhost:8080/bodgeit/product.jsp?prodid=7)
   
   
   * Method: `GET`
@@ -2210,7 +2199,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2225,7 +2214,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2240,7 +2229,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=6`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=6](http://localhost:8080/bodgeit/product.jsp?prodid=6)
   
   
   * Method: `GET`
@@ -2255,7 +2244,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2270,7 +2259,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2285,7 +2274,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2300,7 +2289,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2315,7 +2304,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2330,7 +2319,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2345,7 +2334,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=30`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
   * Method: `GET`
@@ -2360,7 +2349,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=1`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=1](http://localhost:8080/bodgeit/product.jsp?prodid=1)
   
   
   * Method: `GET`
@@ -2375,7 +2364,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2390,7 +2379,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2405,7 +2394,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2436,8 +2425,7 @@ Instances: 67
   
   
   
-### Low (Medium)Password Autocomplete in browser |
-  
+### Low (Medium) : Password Autocomplete in browser
   
   
   
@@ -2448,7 +2436,7 @@ Instances: 67
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `POST`
@@ -2463,7 +2451,7 @@ Instances: 67
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `GET`
@@ -2478,7 +2466,7 @@ Instances: 67
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `GET`
@@ -2493,7 +2481,7 @@ Instances: 67
   
   
   
-* URL: `http://localhost:8080/bodgeit/login.jsp`
+* URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `POST`
@@ -2508,7 +2496,7 @@ Instances: 67
   
   
   
-* URL: `http://localhost:8080/bodgeit/login.jsp`
+* URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `GET`
@@ -2523,7 +2511,7 @@ Instances: 67
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `POST`
@@ -2551,8 +2539,7 @@ Instances: 6
   
   
   
-### Low (Medium)Cookie set without HttpOnly flag |
-  
+### Low (Medium) : Cookie set without HttpOnly flag
   
   
   
@@ -2563,7 +2550,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2578,7 +2565,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2593,7 +2580,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2608,7 +2595,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2623,7 +2610,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2638,7 +2625,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2653,7 +2640,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2668,7 +2655,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2683,7 +2670,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2698,7 +2685,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2713,7 +2700,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2728,7 +2715,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2743,7 +2730,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2758,7 +2745,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2773,7 +2760,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2788,7 +2775,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2803,7 +2790,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2818,7 +2805,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2833,7 +2820,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2848,7 +2835,7 @@ Instances: 6
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -2876,8 +2863,7 @@ Instances: 52
   
   
   
-### Low (Medium)Server Leaks Version Information via "Server" HTTP Response Header Field |
-  
+### Low (Medium) : Server Leaks Version Information via "Server" HTTP Response Header Field
   
   
   
@@ -2888,7 +2874,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=2`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=2](http://localhost:8080/bodgeit/product.jsp?typeid=2)
   
   
   * Method: `GET`
@@ -2900,7 +2886,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=3`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=3](http://localhost:8080/bodgeit/product.jsp?typeid=3)
   
   
   * Method: `GET`
@@ -2912,7 +2898,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -2924,7 +2910,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=1`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=1](http://localhost:8080/bodgeit/product.jsp?typeid=1)
   
   
   * Method: `GET`
@@ -2936,7 +2922,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=6`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=6](http://localhost:8080/bodgeit/product.jsp?typeid=6)
   
   
   * Method: `GET`
@@ -2948,7 +2934,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=7`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=7](http://localhost:8080/bodgeit/product.jsp?typeid=7)
   
   
   * Method: `GET`
@@ -2960,7 +2946,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/about.jsp`
+* URL: [http://localhost:8080/bodgeit/about.jsp](http://localhost:8080/bodgeit/about.jsp)
   
   
   * Method: `GET`
@@ -2972,7 +2958,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=18`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=18](http://localhost:8080/bodgeit/product.jsp?prodid=18)
   
   
   * Method: `GET`
@@ -2984,7 +2970,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=4`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=4](http://localhost:8080/bodgeit/product.jsp?typeid=4)
   
   
   * Method: `GET`
@@ -2996,7 +2982,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null)
   
   
   * Method: `GET`
@@ -3008,7 +2994,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=19`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=19](http://localhost:8080/bodgeit/product.jsp?prodid=19)
   
   
   * Method: `GET`
@@ -3020,7 +3006,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/home.jsp`
+* URL: [http://localhost:8080/bodgeit/home.jsp](http://localhost:8080/bodgeit/home.jsp)
   
   
   * Method: `GET`
@@ -3032,7 +3018,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?typeid=5`
+* URL: [http://localhost:8080/bodgeit/product.jsp?typeid=5](http://localhost:8080/bodgeit/product.jsp?typeid=5)
   
   
   * Method: `GET`
@@ -3044,7 +3030,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=5`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=5](http://localhost:8080/bodgeit/product.jsp?prodid=5)
   
   
   * Method: `GET`
@@ -3056,7 +3042,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `GET`
@@ -3068,7 +3054,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=4`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=4](http://localhost:8080/bodgeit/product.jsp?prodid=4)
   
   
   * Method: `GET`
@@ -3080,7 +3066,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/login.jsp`
+* URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `GET`
@@ -3092,7 +3078,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=7`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=7](http://localhost:8080/bodgeit/product.jsp?prodid=7)
   
   
   * Method: `GET`
@@ -3104,7 +3090,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=6`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=6](http://localhost:8080/bodgeit/product.jsp?prodid=6)
   
   
   * Method: `GET`
@@ -3116,7 +3102,7 @@ Instances: 52
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.8888022663776384&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.8888022663776384&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.8888022663776384&comments&null)
   
   
   * Method: `GET`
@@ -3144,8 +3130,7 @@ Instances: 62
   
   
   
-### Low (Low)Hash Disclosure - MD4 / MD5 |
-  
+### Low (Low) : Hash Disclosure - MD4 / MD5
   
   
   
@@ -3156,7 +3141,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/search.jsp`
+* URL: [http://localhost:8080/bodgeit/search.jsp](http://localhost:8080/bodgeit/search.jsp)
   
   
   * Method: `GET`
@@ -3171,7 +3156,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -3186,7 +3171,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -3201,7 +3186,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit`
+* URL: [http://localhost:8080/bodgeit](http://localhost:8080/bodgeit)
   
   
   * Method: `GET`
@@ -3216,7 +3201,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=8`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=8](http://localhost:8080/bodgeit/product.jsp?prodid=8)
   
   
   * Method: `GET`
@@ -3231,7 +3216,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=21`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=21](http://localhost:8080/bodgeit/product.jsp?prodid=21)
   
   
   * Method: `GET`
@@ -3246,7 +3231,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -3261,7 +3246,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=25`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=25](http://localhost:8080/bodgeit/product.jsp?prodid=25)
   
   
   * Method: `GET`
@@ -3276,7 +3261,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=28`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=28](http://localhost:8080/bodgeit/product.jsp?prodid=28)
   
   
   * Method: `GET`
@@ -3291,7 +3276,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=24`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=24](http://localhost:8080/bodgeit/product.jsp?prodid=24)
   
   
   * Method: `GET`
@@ -3306,7 +3291,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -3321,7 +3306,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -3336,7 +3321,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=22`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=22](http://localhost:8080/bodgeit/product.jsp?prodid=22)
   
   
   * Method: `GET`
@@ -3351,7 +3336,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=29`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=29](http://localhost:8080/bodgeit/product.jsp?prodid=29)
   
   
   * Method: `GET`
@@ -3366,7 +3351,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/register.jsp`
+* URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `POST`
@@ -3381,7 +3366,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -3396,7 +3381,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -3411,7 +3396,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=32`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=32](http://localhost:8080/bodgeit/product.jsp?prodid=32)
   
   
   * Method: `GET`
@@ -3426,7 +3411,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -3441,7 +3426,7 @@ Instances: 62
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -3475,8 +3460,7 @@ Instances: 112
   
   
   
-### Informational (Medium)Storable and Cacheable Content |
-  
+### Informational (Medium) : Storable and Cacheable Content
   
   
   
@@ -3487,7 +3471,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null)
   
   
   * Method: `GET`
@@ -3499,7 +3483,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=14`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=14](http://localhost:8080/bodgeit/product.jsp?prodid=14)
   
   
   * Method: `GET`
@@ -3511,7 +3495,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/style.css`
+* URL: [http://localhost:8080/bodgeit/style.css](http://localhost:8080/bodgeit/style.css)
   
   
   * Method: `GET`
@@ -3523,7 +3507,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=13`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=13](http://localhost:8080/bodgeit/product.jsp?prodid=13)
   
   
   * Method: `GET`
@@ -3535,7 +3519,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=11`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=11](http://localhost:8080/bodgeit/product.jsp?prodid=11)
   
   
   * Method: `GET`
@@ -3547,7 +3531,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/home.jsp`
+* URL: [http://localhost:8080/bodgeit/home.jsp](http://localhost:8080/bodgeit/home.jsp)
   
   
   * Method: `GET`
@@ -3559,7 +3543,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=12`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=12](http://localhost:8080/bodgeit/product.jsp?prodid=12)
   
   
   * Method: `GET`
@@ -3571,7 +3555,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null`
+* URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null)
   
   
   * Method: `GET`
@@ -3583,7 +3567,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=10`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=10](http://localhost:8080/bodgeit/product.jsp?prodid=10)
   
   
   * Method: `GET`
@@ -3595,7 +3579,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=21`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=21](http://localhost:8080/bodgeit/product.jsp?prodid=21)
   
   
   * Method: `GET`
@@ -3607,7 +3591,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=31`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=31](http://localhost:8080/bodgeit/product.jsp?prodid=31)
   
   
   * Method: `GET`
@@ -3619,7 +3603,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=18`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=18](http://localhost:8080/bodgeit/product.jsp?prodid=18)
   
   
   * Method: `GET`
@@ -3631,7 +3615,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=20`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=20](http://localhost:8080/bodgeit/product.jsp?prodid=20)
   
   
   * Method: `GET`
@@ -3643,7 +3627,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=30`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
   * Method: `GET`
@@ -3655,7 +3639,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=17`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=17](http://localhost:8080/bodgeit/product.jsp?prodid=17)
   
   
   * Method: `GET`
@@ -3667,7 +3651,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=16`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=16](http://localhost:8080/bodgeit/product.jsp?prodid=16)
   
   
   * Method: `GET`
@@ -3679,7 +3663,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=32`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=32](http://localhost:8080/bodgeit/product.jsp?prodid=32)
   
   
   * Method: `GET`
@@ -3691,7 +3675,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=15`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=15](http://localhost:8080/bodgeit/product.jsp?prodid=15)
   
   
   * Method: `GET`
@@ -3703,7 +3687,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/search.jsp?q=ZAP`
+* URL: [http://localhost:8080/bodgeit/search.jsp?q=ZAP](http://localhost:8080/bodgeit/search.jsp?q=ZAP)
   
   
   * Method: `GET`
@@ -3715,7 +3699,7 @@ Instances: 112
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `GET`
@@ -3743,8 +3727,7 @@ Instances: 61
   
   
   
-### Informational (Medium)Non-Storable Content |
-  
+### Informational (Medium) : Non-Storable Content
   
   
   
@@ -3755,7 +3738,7 @@ Instances: 61
   
   
   
-* URL: `http://localhost:8080/bodgeit`
+* URL: [http://localhost:8080/bodgeit](http://localhost:8080/bodgeit)
   
   
   * Method: `GET`
@@ -3767,7 +3750,7 @@ Instances: 61
   
   
   
-* URL: `http://localhost:8080/bodgeit/advanced.jsp`
+* URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
@@ -3789,8 +3772,7 @@ Instances: 2
   
   
   
-### Informational (Low)User Controllable HTML Element Attribute (Potential XSS) |
-  
+### Informational (Low) : User Controllable HTML Element Attribute (Potential XSS)
   
   
   
@@ -3801,7 +3783,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=27`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=27](http://localhost:8080/bodgeit/product.jsp?prodid=27)
   
   
   * Method: `GET`
@@ -3813,7 +3795,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=12`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=12](http://localhost:8080/bodgeit/product.jsp?prodid=12)
   
   
   * Method: `GET`
@@ -3825,7 +3807,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=14`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=14](http://localhost:8080/bodgeit/product.jsp?prodid=14)
   
   
   * Method: `GET`
@@ -3837,7 +3819,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=32`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=32](http://localhost:8080/bodgeit/product.jsp?prodid=32)
   
   
   * Method: `GET`
@@ -3849,7 +3831,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=16`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=16](http://localhost:8080/bodgeit/product.jsp?prodid=16)
   
   
   * Method: `GET`
@@ -3861,7 +3843,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=30`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
   * Method: `GET`
@@ -3873,7 +3855,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=21`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=21](http://localhost:8080/bodgeit/product.jsp?prodid=21)
   
   
   * Method: `GET`
@@ -3885,7 +3867,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=30`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
   * Method: `GET`
@@ -3897,7 +3879,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/basket.jsp`
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
@@ -3909,7 +3891,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=29`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=29](http://localhost:8080/bodgeit/product.jsp?prodid=29)
   
   
   * Method: `GET`
@@ -3921,7 +3903,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=16`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=16](http://localhost:8080/bodgeit/product.jsp?prodid=16)
   
   
   * Method: `GET`
@@ -3933,7 +3915,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=17`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=17](http://localhost:8080/bodgeit/product.jsp?prodid=17)
   
   
   * Method: `GET`
@@ -3945,7 +3927,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=13`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=13](http://localhost:8080/bodgeit/product.jsp?prodid=13)
   
   
   * Method: `GET`
@@ -3957,7 +3939,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=23`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=23](http://localhost:8080/bodgeit/product.jsp?prodid=23)
   
   
   * Method: `GET`
@@ -3969,7 +3951,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=10`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=10](http://localhost:8080/bodgeit/product.jsp?prodid=10)
   
   
   * Method: `GET`
@@ -3981,7 +3963,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=10`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=10](http://localhost:8080/bodgeit/product.jsp?prodid=10)
   
   
   * Method: `GET`
@@ -3993,7 +3975,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=28`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=28](http://localhost:8080/bodgeit/product.jsp?prodid=28)
   
   
   * Method: `GET`
@@ -4005,7 +3987,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=25`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=25](http://localhost:8080/bodgeit/product.jsp?prodid=25)
   
   
   * Method: `GET`
@@ -4017,7 +3999,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=11`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=11](http://localhost:8080/bodgeit/product.jsp?prodid=11)
   
   
   * Method: `GET`
@@ -4029,7 +4011,7 @@ Instances: 2
   
   
   
-* URL: `http://localhost:8080/bodgeit/product.jsp?prodid=25`
+* URL: [http://localhost:8080/bodgeit/product.jsp?prodid=25](http://localhost:8080/bodgeit/product.jsp?prodid=25)
   
   
   * Method: `GET`
