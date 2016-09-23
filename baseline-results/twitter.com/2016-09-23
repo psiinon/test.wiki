@@ -1,0 +1,70 @@
+Total of 183 URLs
+PASS: Web Browser XSS Protection Not Enabled [10016]
+PASS: Content-Type Header Missing [10019]
+PASS: X-Frame-Options Header Scanner [10020]
+PASS: Information Disclosure - Debug Error Messages [10023]
+PASS: Information Disclosure - Sensitive Informations in URL [10024]
+PASS: Information Disclosure - Sensitive Information in HTTP Referrer Header [10025]
+PASS: Information Disclosure - Suspicious Comments [10027]
+PASS: Viewstate Scanner [10032]
+PASS: Secure Pages Include Mixed Content [10040]
+PASS: Weak Authentication Method [10105]
+PASS: Private IP Disclosure [2]
+PASS: Session ID in URL Rewrite [3]
+PASS: Script Passive Scan Rules [50001]
+PASS: Insecure JSF ViewState [90001]
+PASS: Charset Mismatch [90011]
+PASS: WSDL File Passive Scanner [90030]
+PASS: Loosely Scoped Cookie [90033]
+WARN: Cookie No HttpOnly Flag [10010] x 536 
+	https://twitter.com/
+	https://twitter.com/robots.txt
+	https://twitter.com/sitemap.xml
+	https://twitter.com/?_escaped_fragment_
+	https://twitter.com/*?lang
+WARN: Cookie Without Secure Flag [10011] x 536 
+	https://twitter.com/
+	https://twitter.com/robots.txt
+	https://twitter.com/sitemap.xml
+	https://twitter.com/?_escaped_fragment_
+	https://twitter.com/*?lang
+WARN: Password Autocomplete in Browser [10012] x 357 
+	https://twitter.com/
+	https://twitter.com/hashtag/*?src
+	https://twitter.com/search?q=%23
+	https://twitter.com/search-home
+	https://twitter.com/i/hello
+WARN: Incomplete or No Cache-control and Pragma HTTP Header Set [10015] x 273 
+	https://twitter.com/
+	https://twitter.com/robots.txt
+	https://twitter.com/hashtag/*?src
+	https://twitter.com/search?q=%23
+	https://twitter.com/search-home
+WARN: Cross-Domain JavaScript Source File Inclusion [10017] x 286 
+	https://twitter.com/
+	https://twitter.com/?_escaped_fragment_
+	https://twitter.com/*?lang
+	https://twitter.com/hashtag/*?src
+	https://twitter.com/search?q=%23
+WARN: X-Content-Type-Options Header Missing [10021] x 1 
+	https://twitter.com/robots.txt
+WARN: HTTP Parameter Override [10026] x 267 
+	https://twitter.com/
+	https://twitter.com/hashtag/*?src
+	https://twitter.com/search?q=%23
+	https://twitter.com/search-home
+	https://twitter.com/i/hello
+WARN: Absence of Anti-CSRF Tokens [10202] x 10 
+	https://twitter.com/?_escaped_fragment_
+	https://twitter.com/*?lang
+	https://twitter.com/search/*/grid
+	https://twitter.com/*
+	https://twitter.com/*/followers
+WARN: Application Error Disclosure [90022] x 9 
+	https://twitter.com/hashtag/*?src
+	https://twitter.com/search?q=%23
+	https://twitter.com/hashtag/*?lang=en
+	https://twitter.com/hashtag/%2A
+	https://twitter.com/hashtag/*?lang=en&src
+FAIL: 0	WARN: 9	INFO: 0	IGNORE: 0	PASS: 17
+LINK: https://twitter.com

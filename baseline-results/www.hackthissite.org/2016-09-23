@@ -1,27 +1,10 @@
-Total of 338 URLs
+Total of 240 URLs
 PASS: Content-Type Header Missing [10019]
 PASS: X-Content-Type-Options Header Missing [10021]
 PASS: Information Disclosure - Debug Error Messages [10023]
 PASS: Information Disclosure - Sensitive Informations in URL [10024]
 PASS: Information Disclosure - Sensitive Information in HTTP Referrer Header [10025]
-PASS: Open Redirect [10028]
-PASS: Cookie Poisoning [10029]
-PASS: User Controllable Charset [10030]
 PASS: Viewstate Scanner [10032]
-PASS: Directory Browsing [10033]
-PASS: Heartbleed OpenSSL Vulnerability (Indicative) [10034]
-PASS: Server Leaks Version Information via "Server" HTTP Response Header Field [10036]
-PASS: Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s) [10037]
-PASS: X-Backend-Server Header Information Leak [10039]
-PASS: HTTP to HTTPS Insecure Transition in Form Post [10041]
-PASS: HTTPS to HTTP Insecure Transition in Form Post [10042]
-PASS: User Controllable JavaScript Event (XSS) [10043]
-PASS: Big Redirect Detected (Potential Sensitive Information Leak) [10044]
-PASS: Insecure Component [10046]
-PASS: Retrieved from Cache [10050]
-PASS: X-ChromeLogger-Data (XCOLD) Header Information Leak [10052]
-PASS: Cross-Domain Misconfiguration [10098]
-PASS: Image Location Scanner [10103]
 PASS: Weak Authentication Method [10105]
 PASS: Private IP Disclosure [2]
 PASS: Session ID in URL Rewrite [3]
@@ -29,43 +12,43 @@ PASS: Script Passive Scan Rules [50001]
 PASS: Insecure JSF ViewState [90001]
 PASS: Charset Mismatch [90011]
 PASS: Application Error Disclosure [90022]
-WARN: Cookie No HttpOnly Flag [10010] x 164 
+WARN: Cookie No HttpOnly Flag [10010] x 126 
 	https://www.hackthissite.org/
 	https://www.hackthissite.org/sitemap.xml
 	https://www.hackthissite.org/missions/
 	https://www.hackthissite.org/killing/all/humans/
 	https://www.hackthissite.org/user/login
-WARN: Cookie Without Secure Flag [10011] x 164 
+WARN: Cookie Without Secure Flag [10011] x 126 
 	https://www.hackthissite.org/
 	https://www.hackthissite.org/sitemap.xml
 	https://www.hackthissite.org/missions/
 	https://www.hackthissite.org/killing/all/humans/
 	https://www.hackthissite.org/user/login
-WARN: Password Autocomplete in Browser [10012] x 166 
+WARN: Password Autocomplete in Browser [10012] x 128 
 	https://www.hackthissite.org/
 	https://www.hackthissite.org/sitemap.xml
 	https://www.hackthissite.org/missions/
 	https://www.hackthissite.org/killing/all/humans/
 	https://www.hackthissite.org/user/login
-WARN: Incomplete or No Cache-control and Pragma HTTP Header Set [10015] x 162 
+WARN: Incomplete or No Cache-control and Pragma HTTP Header Set [10015] x 124 
 	https://www.hackthissite.org/
 	https://www.hackthissite.org/robots.txt
 	https://www.hackthissite.org/missions/
 	https://www.hackthissite.org/user/login
 	https://www.hackthissite.org/advertise/
-WARN: Web Browser XSS Protection Not Enabled [10016] x 190 
+WARN: Web Browser XSS Protection Not Enabled [10016] x 152 
 	https://www.hackthissite.org/
 	https://www.hackthissite.org/sitemap.xml
 	https://www.hackthissite.org/missions/
 	https://www.hackthissite.org/killing/all/humans/
 	https://www.hackthissite.org/user/login
-WARN: Cross-Domain JavaScript Source File Inclusion [10017] x 351 
+WARN: Cross-Domain JavaScript Source File Inclusion [10017] x 275 
 	https://www.hackthissite.org/
 	https://www.hackthissite.org/
 	https://www.hackthissite.org/sitemap.xml
 	https://www.hackthissite.org/sitemap.xml
 	https://www.hackthissite.org/missions/
-WARN: X-Frame-Options Header Not Set [10020] x 186 
+WARN: X-Frame-Options Header Not Set [10020] x 148 
 	https://www.hackthissite.org/
 	https://www.hackthissite.org/missions/
 	https://www.hackthissite.org/user/login
@@ -76,61 +59,10 @@ WARN: HTTP Parameter Override [10026] x 1
 WARN: Information Disclosure - Suspicious Comments [10027] x 2 
 	https://www.hackthissite.org/register
 	https://www.hackthissite.org/register/submit
-WARN: User Controllable HTML Element Attribute (Potential XSS) [10031] x 82 
-	https://www.hackthissite.org/user/login
-	https://www.hackthissite.org/user/login
-	https://www.hackthissite.org/user/login
-	https://www.hackthissite.org/user/login
-	https://www.hackthissite.org/user/login
-WARN: Strict-Transport-Security Header Not Set [10035] x 31 
-	https://www.hackthissite.org/sitemap.xml
-	https://www.hackthissite.org/killing/all/humans/
-	https://www.hackthissite.org/ebooks
-	http://www.hackthissite.org/forums/viewforum.php?f=15
-	http://www.hackthissite.org/forums/viewforum.php?f=14
-WARN: Content Security Policy (CSP) Header Not Set [10038] x 320 
-	https://www.hackthissite.org/
-	https://www.hackthissite.org/sitemap.xml
-	https://www.hackthissite.org/missions/
-	https://www.hackthissite.org/killing/all/humans/
-	https://www.hackthissite.org/forums
 WARN: Secure Pages Include Mixed Content [10040] x 2 
 	https://www.hackthissite.org/pages/programs/programs.php
 	https://www.hackthissite.org/pages/info/linktous.php
-WARN: Non-Storable Content [10049] x 323 
-	https://www.hackthissite.org/
-	https://www.hackthissite.org/robots.txt
-	https://www.hackthissite.org/sitemap.xml
-	https://www.hackthissite.org/missions/
-	https://www.hackthissite.org/killing/all/humans/
-WARN: Cookie Without SameSite Attribute [10054] x 248 
-	https://www.hackthissite.org/
-	https://www.hackthissite.org/sitemap.xml
-	https://www.hackthissite.org/missions/
-	https://www.hackthissite.org/killing/all/humans/
-	https://www.hackthissite.org/user/login
-WARN: Base64 Disclosure [10094] x 757 
-	https://www.hackthissite.org/
-	https://www.hackthissite.org/
-	https://www.hackthissite.org/
-	https://www.hackthissite.org/
-	https://www.hackthissite.org/
-WARN: Timestamp Disclosure - Unix [10096] x 328 
-	https://www.hackthissite.org/
-	https://www.hackthissite.org/robots.txt
-	https://www.hackthissite.org/missions/
-	https://www.hackthissite.org/forums
-	https://www.hackthissite.org/i1G8z4Ao488a55ho798KM7XQhKi0dSiqg4ZhQv3id0249VyKxT5v90Y44cIfPc56F7k8zgwInv2YUs41o
-WARN: Hash Disclosure - SHA-1 [10097] x 192 
-	https://www.hackthissite.org/
-	https://www.hackthissite.org/sitemap.xml
-	https://www.hackthissite.org/missions/
-	https://www.hackthissite.org/killing/all/humans/
-	https://www.hackthissite.org/user/login
-WARN: Source Code Disclosure - SQL [10099] x 2 
-	https://www.hackthissite.org/pages/programs/programs.php
-	https://www.hackthissite.org/articles/read/1141
-WARN: Absence of Anti-CSRF Tokens [10202] x 187 
+WARN: Absence of Anti-CSRF Tokens [10202] x 149 
 	https://www.hackthissite.org/
 	https://www.hackthissite.org/sitemap.xml
 	https://www.hackthissite.org/missions/
@@ -138,11 +70,11 @@ WARN: Absence of Anti-CSRF Tokens [10202] x 187
 	https://www.hackthissite.org/user/login
 WARN: WSDL File Passive Scanner [90030] x 1 
 	https://www.hackthissite.org/pages/hts.rss.php
-WARN: Loosely Scoped Cookie [90033] x 193 
+WARN: Loosely Scoped Cookie [90033] x 155 
+	https://www.hackthissite.org/
 	https://www.hackthissite.org/
 	https://www.hackthissite.org/sitemap.xml
-	https://www.hackthissite.org/
 	https://www.hackthissite.org/missions/
 	https://www.hackthissite.org/killing/all/humans/
-FAIL: 0	WARN: 22	INFO: 0	IGNORE: 0	PASS: 30
+FAIL: 0	WARN: 13	INFO: 0	IGNORE: 0	PASS: 13
 LINK: https://www.hackthissite.org

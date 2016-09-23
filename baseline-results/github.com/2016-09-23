@@ -1,0 +1,64 @@
+Total of 554 URLs
+PASS: Web Browser XSS Protection Not Enabled [10016]
+PASS: Content-Type Header Missing [10019]
+PASS: X-Frame-Options Header Scanner [10020]
+PASS: Information Disclosure - Debug Error Messages [10023]
+PASS: Information Disclosure - Sensitive Informations in URL [10024]
+PASS: Information Disclosure - Sensitive Information in HTTP Referrer Header [10025]
+PASS: Information Disclosure - Suspicious Comments [10027]
+PASS: Viewstate Scanner [10032]
+PASS: Secure Pages Include Mixed Content [10040]
+PASS: Weak Authentication Method [10105]
+PASS: Private IP Disclosure [2]
+PASS: Session ID in URL Rewrite [3]
+PASS: Script Passive Scan Rules [50001]
+PASS: Insecure JSF ViewState [90001]
+PASS: Charset Mismatch [90011]
+PASS: Application Error Disclosure [90022]
+PASS: Loosely Scoped Cookie [90033]
+WARN: Cookie No HttpOnly Flag [10010] x 4 
+	https://github.com/explore
+	https://github.com/explore?since=daily
+	https://github.com/explore?since=weekly
+	https://github.com/explore?since=monthly
+WARN: Cookie Without Secure Flag [10011] x 4 
+	https://github.com/explore
+	https://github.com/explore?since=daily
+	https://github.com/explore?since=weekly
+	https://github.com/explore?since=monthly
+WARN: Password Autocomplete in Browser [10012] x 33 
+	https://github.com/login
+	https://github.com/login?return_to=%2Fekansa%2FOpen-Context-Data
+	https://github.com/login?return_to=%2Fpersonal
+	https://github.com/login?return_to=%2Fopen-source
+	https://github.com/login?return_to=%2Fbusiness
+WARN: Incomplete or No Cache-control and Pragma HTTP Header Set [10015] x 446 
+	https://github.com/
+	https://github.com/robots.txt
+	https://github.com/ekansa/Open-Context-Data
+	https://github.com/personal
+	https://github.com/open-source
+WARN: Cross-Domain JavaScript Source File Inclusion [10017] x 884 
+	https://github.com/
+	https://github.com/
+	https://github.com/
+	https://github.com/ekansa/Open-Context-Data
+	https://github.com/ekansa/Open-Context-Data
+WARN: X-Content-Type-Options Header Missing [10021] x 3 
+	https://github.com/robots.txt
+	https://github.com/opensearch.xml
+	https://github.com/_error.js
+WARN: HTTP Parameter Override [10026] x 3 
+	https://github.com/ekansa/Open-Context-Data/blob/master/README.txt
+	https://github.com/ekansa/Open-Context-Data/blob/master/index.html
+	https://github.com/git/git/blob/v2.10.0/Documentation/RelNotes/2.10.0.txt
+WARN: Absence of Anti-CSRF Tokens [10202] x 340 
+	https://github.com/*/*/tree/master
+	https://github.com/*/*/blob/master
+	https://github.com/ekansa/Open-Context-Data
+	https://github.com/ekansa/opencontext-
+	https://github.com/*/*/pulse
+WARN: WSDL File Passive Scanner [90030] x 1 
+	https://github.com/opensearch.xml
+FAIL: 0	WARN: 9	INFO: 0	IGNORE: 0	PASS: 17
+LINK: https://github.com

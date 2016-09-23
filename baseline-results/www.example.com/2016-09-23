@@ -9,29 +9,8 @@ PASS: Information Disclosure - Sensitive Informations in URL [10024]
 PASS: Information Disclosure - Sensitive Information in HTTP Referrer Header [10025]
 PASS: HTTP Parameter Override [10026]
 PASS: Information Disclosure - Suspicious Comments [10027]
-PASS: Open Redirect [10028]
-PASS: Cookie Poisoning [10029]
-PASS: User Controllable Charset [10030]
-PASS: User Controllable HTML Element Attribute (Potential XSS) [10031]
 PASS: Viewstate Scanner [10032]
-PASS: Directory Browsing [10033]
-PASS: Heartbleed OpenSSL Vulnerability (Indicative) [10034]
-PASS: Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s) [10037]
-PASS: X-Backend-Server Header Information Leak [10039]
 PASS: Secure Pages Include Mixed Content [10040]
-PASS: HTTP to HTTPS Insecure Transition in Form Post [10041]
-PASS: HTTPS to HTTP Insecure Transition in Form Post [10042]
-PASS: User Controllable JavaScript Event (XSS) [10043]
-PASS: Big Redirect Detected (Potential Sensitive Information Leak) [10044]
-PASS: Insecure Component [10046]
-PASS: X-ChromeLogger-Data (XCOLD) Header Information Leak [10052]
-PASS: Cookie Without SameSite Attribute [10054]
-PASS: Base64 Disclosure [10094]
-PASS: Timestamp Disclosure [10096]
-PASS: Hash Disclosure [10097]
-PASS: Cross-Domain Misconfiguration [10098]
-PASS: Source Code Disclosure [10099]
-PASS: Image Location Scanner [10103]
 PASS: Weak Authentication Method [10105]
 PASS: Absence of Anti-CSRF Tokens [10202]
 PASS: Private IP Disclosure [2]
@@ -52,25 +31,5 @@ WARN: X-Frame-Options Header Not Set [10020] x 1
 	https://www.example.com/
 WARN: X-Content-Type-Options Header Missing [10021] x 1 
 	https://www.example.com/
-WARN: Strict-Transport-Security Header Not Set [10035] x 3 
-	https://www.example.com/
-	https://www.example.com/robots.txt
-	https://www.example.com/sitemap.xml
-WARN: Server Leaks Version Information via "Server" HTTP Response Header Field [10036] x 3 
-	https://www.example.com/
-	https://www.example.com/robots.txt
-	https://www.example.com/sitemap.xml
-WARN: Content Security Policy (CSP) Header Not Set [10038] x 3 
-	https://www.example.com/
-	https://www.example.com/robots.txt
-	https://www.example.com/sitemap.xml
-WARN: Storable and Cacheable Content [10049] x 3 
-	https://www.example.com/
-	https://www.example.com/robots.txt
-	https://www.example.com/sitemap.xml
-WARN: Retrieved from Cache [10050] x 3 
-	https://www.example.com/
-	https://www.example.com/robots.txt
-	https://www.example.com/sitemap.xml
-FAIL: 0	WARN: 9	INFO: 0	IGNORE: 0	PASS: 43
+FAIL: 0	WARN: 4	INFO: 0	IGNORE: 0	PASS: 22
 LINK: https://www.example.com
