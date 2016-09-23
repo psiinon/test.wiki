@@ -15,7 +15,6 @@
 
 ##Alert Detail
 
-
   
   
   
@@ -27,7 +26,6 @@
   
 #### Description
 <p>SQL injection may be possible.</p>
-  
   
   
   
@@ -54,7 +52,9 @@ Instances: 1
 <p>The original page results were successfully replicated using the expression [5-2] as the parameter value</p><p>The parameter value being modified was NOT stripped from the HTML output for the purposes of the comparison</p>
   
 ### Reference
-<p>https://www.owasp.org/index.php/Top_10_2010-A1</p><p>https://www.owasp.org/index.php/SQL_Injection_Prevention_Cheat_Sheet</p>
+* https://www.owasp.org/index.php/Top_10_2010-A1
+* https://www.owasp.org/index.php/SQL_Injection_Prevention_Cheat_Sheet
+
   
 #### CWE Id : 89
   
@@ -71,7 +71,6 @@ Instances: 1
   
 #### Description
 <p>Cross-site Scripting (XSS) is an attack technique that involves echoing attacker-supplied code into a user's browser instance. A browser instance can be a standard web browser client, or a browser object embedded in a software product such as the browser within WinAmp, an RSS reader, or an email client. The code itself is usually written in HTML/JavaScript, but may also extend to VBScript, ActiveX, Java, Flash, or any other browser-supported technology.</p><p>When an attacker gets a user's browser to execute his/her code, the code will run within the security context (or zone) of the hosting web site. With this level of privilege, the code has the ability to read, modify and transmit any sensitive data accessible by the browser. A Cross-site Scripted user could have his/her account hijacked (cookie theft), their browser redirected to another location, or possibly shown fraudulent content delivered by the web site they are visiting. Cross-site Scripting attacks essentially compromise the trust relationship between a user and the web site. Applications utilizing browser object instances which load content from the file system may execute code under the local machine zone allowing for system compromise.</p><p></p><p>There are three types of Cross-site Scripting attacks: non-persistent, persistent and DOM-based.</p><p>Non-persistent attacks and DOM-based attacks require a user to either visit a specially crafted link laced with malicious code, or visit a malicious web page containing a web form, which when posted to the vulnerable site, will mount the attack. Using a malicious form will oftentimes take place when the vulnerable resource only accepts HTTP POST requests. In such a case, the form can be submitted automatically, without the victim's knowledge (e.g. by using JavaScript). Upon clicking on the malicious link or submitting the malicious form, the XSS payload will get echoed back and will get interpreted by the user's browser and execute. Another technique to send almost arbitrary requests (GET and POST) is by using an embedded client, such as Adobe Flash.</p><p>Persistent attacks occur when the malicious code is submitted to a web site where it's stored for a period of time. Examples of an attacker's favorite targets often include message board posts, web mail messages, and web chat software. The unsuspecting user is not required to interact with any additional site/link (e.g. an attacker site or a malicious link sent via email), just simply view the web page containing the code.</p>
-  
   
   
   
@@ -98,7 +97,9 @@ Instances: 1
 <p>Phase: Architecture and Design</p><p>Use a vetted library or framework that does not allow this weakness to occur or provides constructs that make this weakness easier to avoid.</p><p>Examples of libraries and frameworks that make it easier to generate properly encoded output include Microsoft's Anti-XSS library, the OWASP ESAPI Encoding module, and Apache Wicket.</p><p></p><p>Phases: Implementation; Architecture and Design</p><p>Understand the context in which your data will be used and the encoding that will be expected. This is especially important when transmitting data between different components, or when generating outputs that can contain multiple encodings at the same time, such as web pages or multi-part mail messages. Study all expected communication protocols and data representations to determine the required encoding strategies.</p><p>For any data that will be output to another web page, especially any data that was received from external inputs, use the appropriate encoding on all non-alphanumeric characters.</p><p>Consult the XSS Prevention Cheat Sheet for more details on the types of encoding and escaping that are needed.</p><p></p><p>Phase: Architecture and Design</p><p>For any security checks that are performed on the client side, ensure that these checks are duplicated on the server side, in order to avoid CWE-602. Attackers can bypass the client-side checks by modifying values after the checks have been performed, or by changing the client to remove the client-side checks entirely. Then, these modified values would be submitted to the server.</p><p></p><p>If available, use structured mechanisms that automatically enforce the separation between data and code. These mechanisms may be able to provide the relevant quoting, encoding, and validation automatically, instead of relying on the developer to provide this capability at every point where output is generated.</p><p></p><p>Phase: Implementation</p><p>For every web page that is generated, use and specify a character encoding such as ISO-8859-1 or UTF-8. When an encoding is not specified, the web browser may choose a different encoding by guessing which encoding is actually being used by the web page. This can cause the web browser to treat certain sequences as special, opening up the client to subtle XSS attacks. See CWE-116 for more mitigations related to encoding/escaping.</p><p></p><p>To help mitigate XSS attacks against the user's session cookie, set the session cookie to be HttpOnly. In browsers that support the HttpOnly feature (such as more recent versions of Internet Explorer and Firefox), this attribute can prevent the user's session cookie from being accessible to malicious client-side scripts that use document.cookie. This is not a complete solution, since HttpOnly is not supported by all browsers. More importantly, XMLHTTPRequest and other powerful browser technologies provide read access to HTTP headers, including the Set-Cookie header in which the HttpOnly flag is set.</p><p></p><p>Assume all input is malicious. Use an "accept known good" input validation strategy, i.e., use a whitelist of acceptable inputs that strictly conform to specifications. Reject any input that does not strictly conform to specifications, or transform it into something that does. Do not rely exclusively on looking for malicious or malformed inputs (i.e., do not rely on a blacklist). However, blacklists can be useful for detecting potential attacks or determining which inputs are so malformed that they should be rejected outright.</p><p></p><p>When performing input validation, consider all potentially relevant properties, including length, type of input, the full range of acceptable values, missing or extra inputs, syntax, consistency across related fields, and conformance to business rules. As an example of business rule logic, "boat" may be syntactically valid because it only contains alphanumeric characters, but it is not valid if you are expecting colors such as "red" or "blue."</p><p></p><p>Ensure that you perform input validation at well-defined interfaces within the application. This will help protect the application even if a component is reused or moved elsewhere.</p>
   
 ### Reference
-<p>http://projects.webappsec.org/Cross-Site-Scripting</p><p>http://cwe.mitre.org/data/definitions/79.html</p>
+* http://projects.webappsec.org/Cross-Site-Scripting
+* http://cwe.mitre.org/data/definitions/79.html
+
   
 #### CWE Id : 79
   
@@ -118,7 +119,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
@@ -129,7 +129,6 @@ Instances: 1
   
   
   * Attack: `ZAP`
-  
   
   
   
@@ -148,7 +147,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -159,7 +157,6 @@ Instances: 1
   
   
   * Attack: `ZAP`
-  
   
   
   
@@ -178,7 +175,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -189,7 +185,6 @@ Instances: 1
   
   
   * Attack: `ZAP`
-  
   
   
   
@@ -208,7 +203,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -219,7 +213,6 @@ Instances: 1
   
   
   * Attack: `ZAP`
-  
   
   
   
@@ -238,7 +231,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -249,7 +241,6 @@ Instances: 1
   
   
   * Attack: `ZAP`
-  
   
   
   
@@ -268,7 +259,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -279,7 +269,6 @@ Instances: 1
   
   
   * Attack: `ZAP`
-  
   
   
   
@@ -298,7 +287,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -309,7 +297,6 @@ Instances: 1
   
   
   * Attack: `ZAP`
-  
   
   
   
@@ -328,7 +315,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -339,7 +325,6 @@ Instances: 1
   
   
   * Attack: `ZAP`
-  
   
   
   
@@ -358,7 +343,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -369,7 +353,6 @@ Instances: 1
   
   
   * Attack: `ZAP`
-  
   
   
   
@@ -388,7 +371,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -399,7 +381,6 @@ Instances: 1
   
   
   * Attack: `ZAP`
-  
   
   
   
@@ -427,7 +408,8 @@ Instances: 35
 <p>Potential Format String Error.  The script closed the connection on a /%s</p>
   
 ### Reference
-<p>https://www.owasp.org/index.php/Format_string_attack</p>
+* https://www.owasp.org/index.php/Format_string_attack
+
   
 #### CWE Id : 134
   
@@ -447,12 +429,10 @@ Instances: 35
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/style.css](http://localhost:8080/bodgeit/style.css)
   
   
   * Method: `GET`
-  
   
   
   
@@ -465,12 +445,10 @@ Instances: 35
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -483,12 +461,10 @@ Instances: 35
   
   
   
-  
 * URL: [http://localhost:8080/sitemap.xml](http://localhost:8080/sitemap.xml)
   
   
   * Method: `GET`
-  
   
   
   
@@ -501,12 +477,10 @@ Instances: 35
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=1](http://localhost:8080/bodgeit/product.jsp?typeid=1)
   
   
   * Method: `GET`
-  
   
   
   
@@ -519,12 +493,10 @@ Instances: 35
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/about.jsp](http://localhost:8080/bodgeit/about.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -537,12 +509,10 @@ Instances: 35
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/search.jsp?q=ZAP](http://localhost:8080/bodgeit/search.jsp?q=ZAP)
   
   
   * Method: `GET`
-  
   
   
   
@@ -555,12 +525,10 @@ Instances: 35
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/contact.jsp](http://localhost:8080/bodgeit/contact.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -573,12 +541,10 @@ Instances: 35
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=6](http://localhost:8080/bodgeit/product.jsp?prodid=6)
   
   
   * Method: `GET`
-  
   
   
   
@@ -591,12 +557,10 @@ Instances: 35
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=9](http://localhost:8080/bodgeit/product.jsp?prodid=9)
   
   
   * Method: `GET`
-  
   
   
   
@@ -609,12 +573,10 @@ Instances: 35
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=6](http://localhost:8080/bodgeit/product.jsp?typeid=6)
   
   
   * Method: `GET`
-  
   
   
   
@@ -636,7 +598,8 @@ Instances: 62
 <p>At "High" threshold this scanner will not alert on client or server error responses.</p>
   
 ### Reference
-<p>http://blogs.msdn.com/b/ieinternals/archive/2010/03/30/combating-clickjacking-with-x-frame-options.aspx</p>
+* http://blogs.msdn.com/b/ieinternals/archive/2010/03/30/combating-clickjacking-with-x-frame-options.aspx
+
 
   
   
@@ -649,7 +612,6 @@ Instances: 62
   
 #### Description
 <p>Buffer overflow errors are characterized by the overwriting of memory spaces of the background web process, which should have never been modified intentionally or unintentionally. Overwriting values of the IP (Instruction Pointer), BP (Base Pointer) and other registers causes exceptions, segmentation faults, and other process errors to occur. Usually these errors end execution of the application in an unexpected way. </p>
-  
   
   
   
@@ -672,7 +634,6 @@ Referer: http://localhost:8080/bodgeit/basket.jsp
 Host: localhost:8080
 
 `
-  
   
   
   
@@ -700,7 +661,6 @@ Host: localhost:8080
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -720,7 +680,6 @@ Referer: http://localhost:8080/bodgeit/basket.jsp
 Host: localhost:8080
 
 `
-  
   
   
   
@@ -748,7 +707,6 @@ Host: localhost:8080
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
@@ -768,7 +726,6 @@ Referer: http://localhost:8080/bodgeit/advanced.jsp
 Host: localhost:8080
 
 `
-  
   
   
   
@@ -796,7 +753,6 @@ Host: localhost:8080
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -816,7 +772,6 @@ Referer: http://localhost:8080/bodgeit/basket.jsp
 Host: localhost:8080
 
 `
-  
   
   
   
@@ -844,7 +799,6 @@ Host: localhost:8080
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -864,7 +818,6 @@ Referer: http://localhost:8080/bodgeit/product.jsp?prodid=3
 Host: localhost:8080
 
 `
-  
   
   
   
@@ -892,7 +845,6 @@ Host: localhost:8080
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -912,7 +864,6 @@ Referer: http://localhost:8080/bodgeit/basket.jsp
 Host: localhost:8080
 
 `
-  
   
   
   
@@ -940,7 +891,6 @@ Host: localhost:8080
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -960,7 +910,6 @@ Referer: http://localhost:8080/bodgeit/basket.jsp
 Host: localhost:8080
 
 `
-  
   
   
   
@@ -988,7 +937,6 @@ Host: localhost:8080
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -1008,7 +956,6 @@ Referer: http://localhost:8080/bodgeit/basket.jsp
 Host: localhost:8080
 
 `
-  
   
   
   
@@ -1036,7 +983,6 @@ Host: localhost:8080
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -1056,7 +1002,6 @@ Referer: http://localhost:8080/bodgeit/basket.jsp
 Host: localhost:8080
 
 `
-  
   
   
   
@@ -1084,7 +1029,6 @@ Host: localhost:8080
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -1104,7 +1048,6 @@ Referer: http://localhost:8080/bodgeit/basket.jsp
 Host: localhost:8080
 
 `
-  
   
   
   
@@ -1141,7 +1084,8 @@ Instances: 36
 <p>Potential Buffer Overflow.  The script closed the connection and threw a 500 Internal Server Error</p>
   
 ### Reference
-<p>https://www.owasp.org/index.php/Buffer_overflow_attack</p>
+* https://www.owasp.org/index.php/Buffer_overflow_attack
+
   
 #### CWE Id : 120
   
@@ -1161,12 +1105,10 @@ Instances: 36
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=17](http://localhost:8080/bodgeit/product.jsp?prodid=17)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1179,12 +1121,10 @@ Instances: 36
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=8](http://localhost:8080/bodgeit/product.jsp?prodid=8)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1197,12 +1137,10 @@ Instances: 36
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1215,12 +1153,10 @@ Instances: 36
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=3](http://localhost:8080/bodgeit/product.jsp?typeid=3)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1233,12 +1169,10 @@ Instances: 36
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1251,12 +1185,10 @@ Instances: 36
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1275,7 +1207,9 @@ Instances: 12
 <p>Phase: Architecture and Design</p><p></p><p>Design throttling mechanisms into the system architecture. The best protection is to limit the amount of resources that an unauthorized user can cause to be expended. A strong authentication and access control model will help prevent such attacks from occurring in the first place. The login application should be protected against DoS attacks as much as possible. Limiting the database access, perhaps by caching result sets, can help minimize the resources expended. To further limit the potential for a DoS attack, consider tracking the rate of requests received from users and blocking requests that exceed a defined rate threshold.</p><p></p><p>Mitigation of resource exhaustion attacks requires that the target system either:</p><p>      recognizes the attack and denies that user further access for a given amount of time, or</p><p>      uniformly throttles all requests in order to make it more difficult to consume resources more quickly than they can again be freed. </p><p></p><p>The first of these solutions is an issue in itself though, since it may allow attackers to prevent the use of the system by a particular valid user. If the attacker impersonates the valid user, he may be able to prevent the user from accessing the server in question.</p><p></p><p>The second solution is simply difficult to effectively institute -- and even when properly done, it does not provide a full solution. It simply makes the attack require more resources on the part of the attacker.</p><p></p><p>Ensure that protocols have specific limits of scale placed on them.</p><p></p><p>Phase: Implementation</p><p>Ensure that all failures in resource allocation place the system into a safe posture.</p>
   
 ### Reference
-<p>http://projects.webappsec.org/Denial-of-Service</p><p>http://cwe.mitre.org/data/definitions/400.html</p>
+* http://projects.webappsec.org/Denial-of-Service
+* http://cwe.mitre.org/data/definitions/400.html
+
 
   
   
@@ -1288,7 +1222,6 @@ Instances: 12
   
 #### Description
 <p>This page contains an error/warning message that may disclose sensitive information like the location of the file that produced the unhandled exception. This information can be used to launch further attacks against the web application. The alert could be a false positive if the error message is found inside a documentation page.</p>
-  
   
   
   
@@ -1312,7 +1245,8 @@ Instances: 1
 <p>Review the source code of this page. Implement custom error pages. Consider implementing a mechanism to provide a unique error reference/identifier to the client (browser) while logging the details on the server side and not exposing them to the user.</p>
   
 ### Reference
-<p></p>
+* 
+
   
 #### CWE Id : 200
   
@@ -1332,7 +1266,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/sitemap.xml](http://localhost:8080/sitemap.xml)
   
   
@@ -1344,7 +1277,6 @@ Instances: 1
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
@@ -1352,7 +1284,6 @@ Instances: 1
   
   
   * Evidence: `<html><head><title>Apache Tomcat/7.0.32 - Error report</title>`
-  
   
   
   
@@ -1377,7 +1308,21 @@ Instances: 3
 <p>CVE: CVE-2013-2067</p><p>CVSS: 6.8</p><p></p><p>CVE: CVE-2013-4444</p><p>CVSS: 6.8</p><p></p><p>CVE: CVE-2014-0227</p><p>CVSS: 6.4</p><p></p><p>CVE: CVE-2013-4286</p><p>CVSS: 5.8</p><p></p><p>CVE: CVE-2014-0050</p><p>CVSS: 5.0</p><p></p><p>CVE: CVE-2014-0075</p><p>CVSS: 5.0</p><p></p><p>CVE: CVE-2013-4322</p><p>CVSS: 4.3</p><p></p><p>CVE: CVE-2013-4590</p><p>CVSS: 4.3</p><p></p><p>CVE: CVE-2014-0096</p><p>CVSS: 4.3</p><p></p><p>CVE: CVE-2014-0099</p><p>CVSS: 4.3</p><p></p><p>CVE: CVE-2014-0119</p><p>CVSS: 4.3</p><p></p><p>CVE: CVE-2013-2071</p><p>CVSS: 2.6</p><p></p><p>CVE: CVE-2013-0346</p><p>CVSS: 2.1</p><p></p><p></p>
   
 ### Reference
-<p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-2067</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4444</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0227</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4286</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0050</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0075</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4322</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4590</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0096</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0099</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0119</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-2071</p><p>http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-0346</p><p></p>
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-2067
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4444
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0227
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4286
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0050
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0075
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4322
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-4590
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0096
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0099
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2014-0119
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-2071
+* http://www.cvedetails.com/cve-details.php?cve_id=CVE-2013-0346
+* 
+
   
 #### CWE Id : 829
 
@@ -1395,7 +1340,6 @@ Instances: 3
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
@@ -1403,7 +1347,6 @@ Instances: 3
   
   
   * Evidence: `<form method="POST">`
-  
   
   
   
@@ -1419,7 +1362,6 @@ Instances: 3
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
@@ -1427,7 +1369,6 @@ Instances: 3
   
   
   * Evidence: `<form method="POST">`
-  
   
   
   
@@ -1443,7 +1384,6 @@ Instances: 3
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
@@ -1451,7 +1391,6 @@ Instances: 3
   
   
   * Evidence: `<form method="POST">`
-  
   
   
   
@@ -1473,7 +1412,8 @@ Instances: 6
 <p>All forms must specify the action URL</p>
   
 ### Reference
-<p>http://java.net/attachments/lists/servlet-spec/jsr340-experts/2012-06/15/OnParameterPollutionAttacks.pdf</p>
+* http://java.net/attachments/lists/servlet-spec/jsr340-experts/2012-06/15/OnParameterPollutionAttacks.pdf
+
 
   
   
@@ -1489,12 +1429,10 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/robots.txt](http://localhost:8080/robots.txt)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1507,12 +1445,10 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=29](http://localhost:8080/bodgeit/product.jsp?prodid=29)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1525,12 +1461,10 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/style.css](http://localhost:8080/bodgeit/style.css)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1543,12 +1477,10 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/](http://localhost:8080/bodgeit/)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1561,12 +1493,10 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/js/util.js](http://localhost:8080/bodgeit/js/util.js)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1579,7 +1509,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
@@ -1588,12 +1517,10 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1606,12 +1533,10 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=31](http://localhost:8080/bodgeit/product.jsp?prodid=31)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1624,12 +1549,10 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=21](http://localhost:8080/bodgeit/product.jsp?prodid=21)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1642,7 +1565,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=32](http://localhost:8080/bodgeit/product.jsp?prodid=32)
   
   
@@ -1651,12 +1573,10 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/about.jsp](http://localhost:8080/bodgeit/about.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1678,7 +1598,9 @@ Instances: 62
 <p>The X-XSS-Protection HTTP response header allows the web server to enable or disable the web browser's XSS protection mechanism. The following values would attempt to enable it: </p><p>X-XSS-Protection: 1; mode=block</p><p>X-XSS-Protection: 1; report=http://www.example.com/xss</p><p>The following values would disable it:</p><p>X-XSS-Protection: 0</p><p>The X-XSS-Protection HTTP response header is currently supported on Internet Explorer, Chrome and Safari (WebKit).</p><p>Note that this alert is only raised if the response body could potentially contain an XSS payload (with a text-based content type, with a non-zero length).</p>
   
 ### Reference
-<p>https://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)_Prevention_Cheat_Sheet</p><p>https://blog.veracode.com/2014/03/guidelines-for-setting-security-headers/</p>
+* https://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)_Prevention_Cheat_Sheet
+* https://blog.veracode.com/2014/03/guidelines-for-setting-security-headers/
+
   
 #### CWE Id : 933
   
@@ -1698,12 +1620,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.16928314968163027&comments&null)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1716,12 +1636,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/score.jsp](http://localhost:8080/bodgeit/score.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1734,12 +1652,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
   * Method: `POST`
-  
   
   
   
@@ -1752,12 +1668,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/home.jsp](http://localhost:8080/bodgeit/home.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1770,12 +1684,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1788,12 +1700,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=20](http://localhost:8080/bodgeit/product.jsp?prodid=20)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1806,12 +1716,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=3](http://localhost:8080/bodgeit/product.jsp?typeid=3)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1824,12 +1732,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
   * Method: `POST`
-  
   
   
   
@@ -1842,12 +1748,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=1](http://localhost:8080/bodgeit/product.jsp?typeid=1)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1860,12 +1764,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/sitemap.xml](http://localhost:8080/sitemap.xml)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1884,7 +1786,14 @@ Instances: 62
 <p>Ensure that your web server, application server, load balancer, etc. is configured to set all of the following Content Security Policy headers, to achieve optimal browser support: "Content-Security-Policy" for Chrome 25+, Firefox 23+ and Safari 7+, "X-Content-Security-Policy" for Firefox 4.0+ and Internet Explorer 10+, and "X-WebKit-CSP" for Chrome 14+ and Safari 6+.</p>
   
 ### Reference
-<p>https://developer.mozilla.org/en-US/docs/Web/Security/CSP/Introducing_Content_Security_Policy</p><p>https://www.owasp.org/index.php/Content_Security_Policy</p><p>http://www.w3.org/TR/CSP/</p><p>http://w3c.github.io/webappsec/specs/content-security-policy/csp-specification.dev.html</p><p>http://www.html5rocks.com/en/tutorials/security/content-security-policy/</p><p>http://caniuse.com/#feat=contentsecuritypolicy</p><p>http://content-security-policy.com/</p>
+* https://developer.mozilla.org/en-US/docs/Web/Security/CSP/Introducing_Content_Security_Policy
+* https://www.owasp.org/index.php/Content_Security_Policy
+* http://www.w3.org/TR/CSP/
+* http://w3c.github.io/webappsec/specs/content-security-policy/csp-specification.dev.html
+* http://www.html5rocks.com/en/tutorials/security/content-security-policy/
+* http://caniuse.com/#feat=contentsecuritypolicy
+* http://content-security-policy.com/
+
 
   
   
@@ -1900,12 +1809,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/style.css](http://localhost:8080/bodgeit/style.css)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1918,12 +1825,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1936,12 +1841,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1954,12 +1857,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=1](http://localhost:8080/bodgeit/product.jsp?typeid=1)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1972,12 +1873,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
   * Method: `GET`
-  
   
   
   
@@ -1990,12 +1889,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=3](http://localhost:8080/bodgeit/product.jsp?typeid=3)
   
   
   * Method: `GET`
-  
   
   
   
@@ -2008,12 +1905,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=19](http://localhost:8080/bodgeit/product.jsp?prodid=19)
   
   
   * Method: `GET`
-  
   
   
   
@@ -2026,12 +1921,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=5](http://localhost:8080/bodgeit/product.jsp?typeid=5)
   
   
   * Method: `GET`
-  
   
   
   
@@ -2044,12 +1937,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=6](http://localhost:8080/bodgeit/product.jsp?typeid=6)
   
   
   * Method: `GET`
-  
   
   
   
@@ -2062,12 +1953,10 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=23](http://localhost:8080/bodgeit/product.jsp?prodid=23)
   
   
   * Method: `GET`
-  
   
   
   
@@ -2089,7 +1978,9 @@ Instances: 62
 <p>This issue still applies to error type pages (401, 403, 500, etc) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.</p><p>At "High" threshold this scanner will not alert on client or server error responses.</p>
   
 ### Reference
-<p>http://msdn.microsoft.com/en-us/library/ie/gg622941%28v=vs.85%29.aspx</p><p>https://www.owasp.org/index.php/List_of_useful_HTTP_headers</p>
+* http://msdn.microsoft.com/en-us/library/ie/gg622941%28v=vs.85%29.aspx
+* https://www.owasp.org/index.php/List_of_useful_HTTP_headers
+
   
 #### WASC Id : 15
 
@@ -2107,7 +1998,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=9](http://localhost:8080/bodgeit/product.jsp?prodid=9)
   
   
@@ -2122,7 +2012,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2137,7 +2026,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2148,7 +2036,6 @@ Instances: 62
   
   
   * Evidence: `None. Warning only.`
-  
   
   
   
@@ -2167,7 +2054,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
@@ -2178,7 +2064,6 @@ Instances: 62
   
   
   * Evidence: `None. Warning only.`
-  
   
   
   
@@ -2197,7 +2082,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2212,7 +2096,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2223,7 +2106,6 @@ Instances: 62
   
   
   * Evidence: `None. Warning only.`
-  
   
   
   
@@ -2242,7 +2124,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2253,22 +2134,6 @@ Instances: 62
   
   
   * Evidence: `None. Warning only.`
-  
-  
-  
-  
-  
-* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
-  
-  
-  * Method: `POST`
-  
-  
-  * Attack: `None. Warning only.`
-  
-  
-  * Evidence: `None. Warning only.`
-  
   
   
   
@@ -2287,6 +2152,19 @@ Instances: 62
   
   
   
+* URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
+  
+  
+  * Method: `POST`
+  
+  
+  * Attack: `None. Warning only.`
+  
+  
+  * Evidence: `None. Warning only.`
+  
+  
+  
   
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
@@ -2302,7 +2180,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2317,7 +2194,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2328,7 +2204,6 @@ Instances: 62
   
   
   * Evidence: `None. Warning only.`
-  
   
   
   
@@ -2347,7 +2222,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=1](http://localhost:8080/bodgeit/product.jsp?prodid=1)
   
   
@@ -2362,7 +2236,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2377,7 +2250,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2388,7 +2260,6 @@ Instances: 62
   
   
   * Evidence: `None. Warning only.`
-  
   
   
   
@@ -2416,7 +2287,9 @@ Instances: 67
 <p>No known Anti-CSRF tokens [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token] were found in the following HTML forms: [Form 1: "productid" "price" "quantity" ].  </p>
   
 ### Reference
-<p>http://projects.webappsec.org/Cross-Site-Request-Forgery</p><p>http://cwe.mitre.org/data/definitions/352.html</p>
+* http://projects.webappsec.org/Cross-Site-Request-Forgery
+* http://cwe.mitre.org/data/definitions/352.html
+
   
 #### WASC Id : 9
 
@@ -2434,7 +2307,6 @@ Instances: 67
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
@@ -2445,7 +2317,6 @@ Instances: 67
   
   
   * Evidence: `<input id="password1" name="password1" type="password">`
-  
   
   
   
@@ -2464,7 +2335,6 @@ Instances: 67
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
@@ -2475,7 +2345,6 @@ Instances: 67
   
   
   * Evidence: `<input id="password1" name="password1" type="password">`
-  
   
   
   
@@ -2494,7 +2363,6 @@ Instances: 67
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
@@ -2505,7 +2373,6 @@ Instances: 67
   
   
   * Evidence: `<input id="password" name="password" type="password">`
-  
   
   
   
@@ -2530,7 +2397,8 @@ Instances: 6
 <p>Turn off AUTOCOMPLETE attribute in form or individual input elements containing password by using AUTOCOMPLETE='OFF'</p>
   
 ### Reference
-<p>http://msdn.microsoft.com/library/default.asp?url=/workshop/author/forms/autocomplete_ovr.asp</p>
+* http://msdn.microsoft.com/library/default.asp?url=/workshop/author/forms/autocomplete_ovr.asp
+
   
 #### CWE Id : 525
 
@@ -2548,7 +2416,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2559,7 +2426,6 @@ Instances: 6
   
   
   * Evidence: `b_id=13261`
-  
   
   
   
@@ -2578,7 +2444,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2589,7 +2454,6 @@ Instances: 6
   
   
   * Evidence: `b_id=13297`
-  
   
   
   
@@ -2608,7 +2472,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2619,7 +2482,6 @@ Instances: 6
   
   
   * Evidence: `b_id=13263`
-  
   
   
   
@@ -2638,7 +2500,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2649,7 +2510,6 @@ Instances: 6
   
   
   * Evidence: `b_id=13270`
-  
   
   
   
@@ -2668,7 +2528,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2679,7 +2538,6 @@ Instances: 6
   
   
   * Evidence: `b_id=13285`
-  
   
   
   
@@ -2698,7 +2556,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2709,7 +2566,6 @@ Instances: 6
   
   
   * Evidence: `b_id=13253`
-  
   
   
   
@@ -2728,7 +2584,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2739,7 +2594,6 @@ Instances: 6
   
   
   * Evidence: `b_id=13268`
-  
   
   
   
@@ -2758,7 +2612,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2769,7 +2622,6 @@ Instances: 6
   
   
   * Evidence: `b_id=13257`
-  
   
   
   
@@ -2788,7 +2640,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2799,7 +2650,6 @@ Instances: 6
   
   
   * Evidence: `b_id=13269`
-  
   
   
   
@@ -2818,7 +2668,6 @@ Instances: 6
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -2829,7 +2678,6 @@ Instances: 6
   
   
   * Evidence: `b_id=13265`
-  
   
   
   
@@ -2854,7 +2702,8 @@ Instances: 52
 <p>Ensure that the HttpOnly flag is set for all cookies.</p>
   
 ### Reference
-<p>www.owasp.org/index.php/HttpOnly</p>
+* www.owasp.org/index.php/HttpOnly
+
   
 #### WASC Id : 13
 
@@ -2872,7 +2721,6 @@ Instances: 52
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=2](http://localhost:8080/bodgeit/product.jsp?typeid=2)
   
   
@@ -2880,7 +2728,6 @@ Instances: 52
   
   
   * Evidence: `Apache-Coyote/1.1`
-  
   
   
   
@@ -2896,7 +2743,6 @@ Instances: 52
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/advanced.jsp](http://localhost:8080/bodgeit/advanced.jsp)
   
   
@@ -2904,7 +2750,6 @@ Instances: 52
   
   
   * Evidence: `Apache-Coyote/1.1`
-  
   
   
   
@@ -2920,7 +2765,6 @@ Instances: 52
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=6](http://localhost:8080/bodgeit/product.jsp?typeid=6)
   
   
@@ -2928,7 +2772,6 @@ Instances: 52
   
   
   * Evidence: `Apache-Coyote/1.1`
-  
   
   
   
@@ -2944,7 +2787,6 @@ Instances: 52
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/about.jsp](http://localhost:8080/bodgeit/about.jsp)
   
   
@@ -2952,7 +2794,6 @@ Instances: 52
   
   
   * Evidence: `Apache-Coyote/1.1`
-  
   
   
   
@@ -2968,7 +2809,6 @@ Instances: 52
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=4](http://localhost:8080/bodgeit/product.jsp?typeid=4)
   
   
@@ -2976,7 +2816,6 @@ Instances: 52
   
   
   * Evidence: `Apache-Coyote/1.1`
-  
   
   
   
@@ -2992,7 +2831,6 @@ Instances: 52
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=19](http://localhost:8080/bodgeit/product.jsp?prodid=19)
   
   
@@ -3000,7 +2838,6 @@ Instances: 52
   
   
   * Evidence: `Apache-Coyote/1.1`
-  
   
   
   
@@ -3016,7 +2853,6 @@ Instances: 52
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?typeid=5](http://localhost:8080/bodgeit/product.jsp?typeid=5)
   
   
@@ -3024,7 +2860,6 @@ Instances: 52
   
   
   * Evidence: `Apache-Coyote/1.1`
-  
   
   
   
@@ -3040,7 +2875,6 @@ Instances: 52
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
@@ -3048,7 +2882,6 @@ Instances: 52
   
   
   * Evidence: `Apache-Coyote/1.1`
-  
   
   
   
@@ -3064,7 +2897,6 @@ Instances: 52
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/login.jsp](http://localhost:8080/bodgeit/login.jsp)
   
   
@@ -3072,7 +2904,6 @@ Instances: 52
   
   
   * Evidence: `Apache-Coyote/1.1`
-  
   
   
   
@@ -3088,7 +2919,6 @@ Instances: 52
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=6](http://localhost:8080/bodgeit/product.jsp?prodid=6)
   
   
@@ -3096,7 +2926,6 @@ Instances: 52
   
   
   * Evidence: `Apache-Coyote/1.1`
-  
   
   
   
@@ -3118,7 +2947,11 @@ Instances: 62
 <p>Ensure that your web server, application server, load balancer, etc. is configured to suppress the "Server" header or provide generic details.</p>
   
 ### Reference
-<p>http://httpd.apache.org/docs/current/mod/core.html#servertokens</p><p>http://msdn.microsoft.com/en-us/library/ff648552.aspx#ht_urlscan_007</p><p>http://blogs.msdn.com/b/varunm/archive/2013/04/23/remove-unwanted-http-response-headers.aspx</p><p>http://www.troyhunt.com/2012/02/shhh-dont-let-your-response-headers.html</p>
+* http://httpd.apache.org/docs/current/mod/core.html#servertokens
+* http://msdn.microsoft.com/en-us/library/ff648552.aspx#ht_urlscan_007
+* http://blogs.msdn.com/b/varunm/archive/2013/04/23/remove-unwanted-http-response-headers.aspx
+* http://www.troyhunt.com/2012/02/shhh-dont-let-your-response-headers.html
+
   
 #### CWE Id : 200
   
@@ -3138,7 +2971,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/search.jsp](http://localhost:8080/bodgeit/search.jsp)
   
   
@@ -3149,7 +2981,6 @@ Instances: 62
   
   
   * Evidence: `D65BB524409CD35AC07846C2FD0375B6`
-  
   
   
   
@@ -3168,7 +2999,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -3179,7 +3009,6 @@ Instances: 62
   
   
   * Evidence: `4A3DE1AD0D4D5075CCE91D91F5A331D0`
-  
   
   
   
@@ -3198,7 +3027,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=8](http://localhost:8080/bodgeit/product.jsp?prodid=8)
   
   
@@ -3209,7 +3037,6 @@ Instances: 62
   
   
   * Evidence: `044BB085D07E10E83AB9A5582D875F5C`
-  
   
   
   
@@ -3228,7 +3055,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -3239,7 +3065,6 @@ Instances: 62
   
   
   * Evidence: `DD054A4CD4B9C775984DB5062154FCEA`
-  
   
   
   
@@ -3258,7 +3083,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=28](http://localhost:8080/bodgeit/product.jsp?prodid=28)
   
   
@@ -3269,7 +3093,6 @@ Instances: 62
   
   
   * Evidence: `3F30D703A42EA2643F8155AFC5297A3F`
-  
   
   
   
@@ -3288,7 +3111,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -3299,7 +3121,6 @@ Instances: 62
   
   
   * Evidence: `8EFF215E60BBF5FFEB07ED222CE098FE`
-  
   
   
   
@@ -3318,7 +3139,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=22](http://localhost:8080/bodgeit/product.jsp?prodid=22)
   
   
@@ -3329,7 +3149,6 @@ Instances: 62
   
   
   * Evidence: `DB5442839FCCFE328479340EE80FA661`
-  
   
   
   
@@ -3348,7 +3167,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/register.jsp](http://localhost:8080/bodgeit/register.jsp)
   
   
@@ -3359,7 +3177,6 @@ Instances: 62
   
   
   * Evidence: `8154D0C0065663F60EA90401975D4FEE`
-  
   
   
   
@@ -3378,7 +3195,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -3389,7 +3205,6 @@ Instances: 62
   
   
   * Evidence: `21D1F60C7C76E6315078C82C3EA8F4A0`
-  
   
   
   
@@ -3408,7 +3223,6 @@ Instances: 62
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/basket.jsp](http://localhost:8080/bodgeit/basket.jsp)
   
   
@@ -3419,7 +3233,6 @@ Instances: 62
   
   
   * Evidence: `6DC303728EB4E1EB00E630AFC3CB60F8`
-  
   
   
   
@@ -3447,7 +3260,10 @@ Instances: 112
 <p>D65BB524409CD35AC07846C2FD0375B6</p>
   
 ### Reference
-<p>https://www.owasp.org/index.php/Top_10_2013-A6-Sensitive_Data_Exposure</p><p>http://projects.webappsec.org/w/page/13246936/Information%20Leakage</p><p>http://openwall.info/wiki/john/sample-hashes</p>
+* https://www.owasp.org/index.php/Top_10_2013-A6-Sensitive_Data_Exposure
+* http://projects.webappsec.org/w/page/13246936/Information%20Leakage
+* http://openwall.info/wiki/john/sample-hashes
+
   
 #### CWE Id : 200
   
@@ -3467,7 +3283,6 @@ Instances: 112
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null](http://localhost:8080/bodgeit/contact.jsp?anticsrf=0.6348328989514952&comments&null)
   
   
@@ -3475,7 +3290,6 @@ Instances: 112
   
   
   * Evidence: `In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.`
-  
   
   
   
@@ -3491,7 +3305,6 @@ Instances: 112
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/style.css](http://localhost:8080/bodgeit/style.css)
   
   
@@ -3499,7 +3312,6 @@ Instances: 112
   
   
   * Evidence: `In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.`
-  
   
   
   
@@ -3515,7 +3327,6 @@ Instances: 112
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=11](http://localhost:8080/bodgeit/product.jsp?prodid=11)
   
   
@@ -3523,7 +3334,6 @@ Instances: 112
   
   
   * Evidence: `In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.`
-  
   
   
   
@@ -3539,7 +3349,6 @@ Instances: 112
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=12](http://localhost:8080/bodgeit/product.jsp?prodid=12)
   
   
@@ -3547,7 +3356,6 @@ Instances: 112
   
   
   * Evidence: `In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.`
-  
   
   
   
@@ -3563,7 +3371,6 @@ Instances: 112
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=10](http://localhost:8080/bodgeit/product.jsp?prodid=10)
   
   
@@ -3571,7 +3378,6 @@ Instances: 112
   
   
   * Evidence: `In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.`
-  
   
   
   
@@ -3587,7 +3393,6 @@ Instances: 112
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=31](http://localhost:8080/bodgeit/product.jsp?prodid=31)
   
   
@@ -3595,7 +3400,6 @@ Instances: 112
   
   
   * Evidence: `In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.`
-  
   
   
   
@@ -3611,7 +3415,6 @@ Instances: 112
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=20](http://localhost:8080/bodgeit/product.jsp?prodid=20)
   
   
@@ -3619,7 +3422,6 @@ Instances: 112
   
   
   * Evidence: `In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.`
-  
   
   
   
@@ -3635,7 +3437,6 @@ Instances: 112
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=17](http://localhost:8080/bodgeit/product.jsp?prodid=17)
   
   
@@ -3643,7 +3444,6 @@ Instances: 112
   
   
   * Evidence: `In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.`
-  
   
   
   
@@ -3659,7 +3459,6 @@ Instances: 112
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=32](http://localhost:8080/bodgeit/product.jsp?prodid=32)
   
   
@@ -3667,7 +3466,6 @@ Instances: 112
   
   
   * Evidence: `In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.`
-  
   
   
   
@@ -3683,7 +3481,6 @@ Instances: 112
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/search.jsp?q=ZAP](http://localhost:8080/bodgeit/search.jsp?q=ZAP)
   
   
@@ -3691,7 +3488,6 @@ Instances: 112
   
   
   * Evidence: `In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.`
-  
   
   
   
@@ -3713,7 +3509,10 @@ Instances: 61
 <p>Validate that the response does not contain sensitive, personal or user-specific information.  If it does, consider the use of the following HTTP response headers, to limit, or prevent the content being stored and retrieved from the cache by another user:</p><p>Cache-Control: no-cache, no-store, must-revalidate, private</p><p>Pragma: no-cache</p><p>Expires: 0</p><p>This configuration directs both HTTP 1.0 and HTTP 1.1 compliant caching servers to not store the response, and to not retrieve the response (without validation) from the cache, in response to a similar request. </p>
   
 ### Reference
-<p>https://tools.ietf.org/html/rfc7234</p><p>https://tools.ietf.org/html/rfc7231</p><p>http://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html (obsoleted by rfc7234)</p>
+* https://tools.ietf.org/html/rfc7234
+* https://tools.ietf.org/html/rfc7231
+* http://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html (obsoleted by rfc7234)
+
   
 #### CWE Id : 524
   
@@ -3733,7 +3532,6 @@ Instances: 61
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit](http://localhost:8080/bodgeit)
   
   
@@ -3741,7 +3539,6 @@ Instances: 61
   
   
   * Evidence: `302`
-  
   
   
   
@@ -3763,7 +3560,10 @@ Instances: 2
 <p>The content may be marked as storable by ensuring that the following conditions are satisfied:</p><p>The request method must be understood by the cache and defined as being cacheable ("GET", "HEAD", and "POST" are currently defined as cacheable)</p><p>The response status code must be understood by the cache (one of the 1XX, 2XX, 3XX, 4XX, or 5XX response classes are generally understood)</p><p>The "no-store" cache directive must not appear in the request or response header fields</p><p>For caching by "shared" caches such as "proxy" caches, the "private" response directive must not appear in the response</p><p>For caching by "shared" caches such as "proxy" caches, the "Authorization" header field must not appear in the request, unless the response explicitly allows it (using one of the "must-revalidate", "public", or "s-maxage" Cache-Control response directives)</p><p>In addition to the conditions above, at least one of the following conditions must also be satisfied by the response:</p><p>It must contain an "Expires" header field</p><p>It must contain a "max-age" response directive</p><p>For "shared" caches such as "proxy" caches, it must contain a "s-maxage" response directive</p><p>It must contain a "Cache Control Extension" that allows it to be cached</p><p>It must have a status code that is defined as cacheable by default (200, 203, 204, 206, 300, 301, 404, 405, 410, 414, 501).   </p>
   
 ### Reference
-<p>https://tools.ietf.org/html/rfc7234</p><p>https://tools.ietf.org/html/rfc7231</p><p>http://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html (obsoleted by rfc7234)</p>
+* https://tools.ietf.org/html/rfc7234
+* https://tools.ietf.org/html/rfc7231
+* http://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html (obsoleted by rfc7234)
+
 
   
   
@@ -3779,7 +3579,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=27](http://localhost:8080/bodgeit/product.jsp?prodid=27)
   
   
@@ -3787,7 +3586,6 @@ Instances: 2
   
   
   * Parameter: `content-type`
-  
   
   
   
@@ -3803,7 +3601,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=14](http://localhost:8080/bodgeit/product.jsp?prodid=14)
   
   
@@ -3811,7 +3608,6 @@ Instances: 2
   
   
   * Parameter: `content-type`
-  
   
   
   
@@ -3827,7 +3623,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=16](http://localhost:8080/bodgeit/product.jsp?prodid=16)
   
   
@@ -3839,7 +3634,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
@@ -3847,7 +3641,6 @@ Instances: 2
   
   
   * Parameter: `content-type`
-  
   
   
   
@@ -3863,7 +3656,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=30](http://localhost:8080/bodgeit/product.jsp?prodid=30)
   
   
@@ -3871,7 +3663,6 @@ Instances: 2
   
   
   * Parameter: `content-type`
-  
   
   
   
@@ -3887,7 +3678,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=29](http://localhost:8080/bodgeit/product.jsp?prodid=29)
   
   
@@ -3895,7 +3685,6 @@ Instances: 2
   
   
   * Parameter: `content-type`
-  
   
   
   
@@ -3911,7 +3700,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=17](http://localhost:8080/bodgeit/product.jsp?prodid=17)
   
   
@@ -3919,7 +3707,6 @@ Instances: 2
   
   
   * Parameter: `content-type`
-  
   
   
   
@@ -3935,7 +3722,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=23](http://localhost:8080/bodgeit/product.jsp?prodid=23)
   
   
@@ -3947,7 +3733,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=10](http://localhost:8080/bodgeit/product.jsp?prodid=10)
   
   
@@ -3959,7 +3744,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=10](http://localhost:8080/bodgeit/product.jsp?prodid=10)
   
   
@@ -3967,7 +3751,6 @@ Instances: 2
   
   
   * Parameter: `content-type`
-  
   
   
   
@@ -3983,7 +3766,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=25](http://localhost:8080/bodgeit/product.jsp?prodid=25)
   
   
@@ -3995,7 +3777,6 @@ Instances: 2
   
   
   
-  
 * URL: [http://localhost:8080/bodgeit/product.jsp?prodid=11](http://localhost:8080/bodgeit/product.jsp?prodid=11)
   
   
@@ -4003,7 +3784,6 @@ Instances: 2
   
   
   * Parameter: `content-type`
-  
   
   
   
@@ -4028,4 +3808,5 @@ Instances: 31
 <p>User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:</p><p></p><p>http://localhost:8080/bodgeit/product.jsp?prodid=27</p><p></p><p>appears to include user input in: </p><p></p><p>a(n) [input] tag [value] attribute </p><p></p><p>The user input found was:</p><p>prodid=27</p><p></p><p>The user-controlled value was:</p><p>27</p>
   
 ### Reference
-<p>http://websecuritytool.codeplex.com/wikipage?title=Checks#user-controlled-html-attribute</p>
+* http://websecuritytool.codeplex.com/wikipage?title=Checks#user-controlled-html-attribute
+
