@@ -76,16 +76,16 @@ CSRF attacks are effective in a number of situations, including:
 
 CSRF has primarily been used to perform an action against a target site using the victim's privileges, but recent techniques have been discovered to disclose information by gaining access to the response. The risk of information disclosure is dramatically increased when the target site is vulnerable to XSS, because XSS can be used as a platform for CSRF, allowing the attack to operate within the bounds of the same-origin policy.
 
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/login.jsp ](http://localhost:8080/bodgeit/login.jsp)
+* URL: http://localhost:8080/bodgeit/login.jsp
   * Method: `GET`
   * Evidence: `<form method="POST">`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=16 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=16)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=16
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/search.jsp ](http://localhost:8080/bodgeit/search.jsp)
+* URL: http://localhost:8080/bodgeit/search.jsp
   * Method: `GET`
   * Evidence: `<FORM name='query' method='GET'>`
 
@@ -143,7 +143,7 @@ There are three types of Cross-site Scripting attacks: non-persistent, persisten
 Non-persistent attacks and DOM-based attacks require a user to either visit a specially crafted link laced with malicious code, or visit a malicious web page containing a web form, which when posted to the vulnerable site, will mount the attack. Using a malicious form will oftentimes take place when the vulnerable resource only accepts HTTP POST requests. In such a case, the form can be submitted automatically, without the victim's knowledge (e.g. by using JavaScript). Upon clicking on the malicious link or submitting the malicious form, the XSS payload will get echoed back and will get interpreted by the user's browser and execute. Another technique to send almost arbitrary requests (GET and POST) is by using an embedded client, such as Adobe Flash.
 Persistent attacks occur when the malicious code is submitted to a web site where it's stored for a period of time. Examples of an attacker's favorite targets often include message board posts, web mail messages, and web chat software. The unsuspecting user is not required to interact with any additional site/link (e.g. an attacker site or a malicious link sent via email), just simply view the web page containing the code.
 
-* URL: [ http://localhost:8080/bodgeit/search.jsp%23jaVasCript:/*-/*%60/*%5C%60/*'/*%22/**/(/*%20*/oNcliCk=alert()%20)//%250D%250A%250d%250a//%3C/stYle/%3C/titLe/%3C/teXtarEa/%3C/scRipt/--!%3E%5Cx3csVg/%3CsVg/oNloAd=alert()//%3E%5Cx3e ](http://localhost:8080/bodgeit/search.jsp%23jaVasCript:/*-/*%60/*%5C%60/*'/*%22/**/(/*%20*/oNcliCk=alert(&29%20&29//%250D%250A%250d%250a//%3C/stYle/%3C/titLe/%3C/teXtarEa/%3C/scRipt/--!%3E%5Cx3csVg/%3CsVg/oNloAd=alert(&29//%3E%5Cx3e)
+* URL: http://localhost:8080/bodgeit/search.jsp%23jaVasCript:/*-/*%60/*%5C%60/*'/*%22/**/(/*%20*/oNcliCk=alert(&29%20&29//%250D%250A%250d%250a//%3C/stYle/%3C/titLe/%3C/teXtarEa/%3C/scRipt/--!%3E%5Cx3csVg/%3CsVg/oNloAd=alert(&29//%3E%5Cx3e
   * Method: `GET`
   * Evidence: ``
 
@@ -199,37 +199,37 @@ Ensure that you perform input validation at well-defined interfaces within the a
 
 Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page — covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/login.jsp ](http://localhost:8080/bodgeit/login.jsp)
+* URL: http://localhost:8080/bodgeit/login.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=6 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=6)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=6
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/search.jsp ](http://localhost:8080/bodgeit/search.jsp)
+* URL: http://localhost:8080/bodgeit/search.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/robots.txt ](http://localhost:8080/robots.txt)
+* URL: http://localhost:8080/robots.txt
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/sitemap.xml ](http://localhost:8080/sitemap.xml)
+* URL: http://localhost:8080/sitemap.xml
   * Method: `GET`
   * Evidence: ``
 
@@ -267,10 +267,10 @@ Ensure that your web server, application server, load balancer, etc. is configur
 
 Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server
 
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records
   * Method: `GET`
   * Evidence: `Access-Control-Allow-Origin: *`
-* URL: [ https://location.services.mozilla.com/v1/country%3Fkey=7e40f68c-7938-4c5d-9f95-e61647c213eb ](https://location.services.mozilla.com/v1/country%3Fkey=7e40f68c-7938-4c5d-9f95-e61647c213eb)
+* URL: https://location.services.mozilla.com/v1/country%3Fkey=7e40f68c-7938-4c5d-9f95-e61647c213eb
   * Method: `GET`
   * Evidence: `Access-Control-Allow-Origin: *`
 
@@ -307,49 +307,49 @@ Many times DoS attacks will attempt to consume all of a web site's available sys
 
 As today's web application environments include a web server, database server and an authentication server, DoS at the application layer may target each of these independent components. Unlike DoS at the network layer, where a large number of connection attempts are required, DoS at the application layer is a much simpler task to perform.
 
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js/ ](http://localhost:8080/bodgeit/js/)
+* URL: http://localhost:8080/bodgeit/js/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=3 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=3)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=3
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=2 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=2)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=2
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/blocklists/collections/gfx%3F_expected=1606146402211 ](https://firefox.settings.services.mozilla.com/v1/buckets/blocklists/collections/gfx%3F_expected=1606146402211)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/blocklists/collections/gfx%3F_expected=1606146402211
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/hijack-blocklists%3F_expected=1605801189258 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/hijack-blocklists%3F_expected=1605801189258)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/hijack-blocklists%3F_expected=1605801189258
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/password-recipes%3F_expected=1600889167888 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/password-recipes%3F_expected=1600889167888)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/password-recipes%3F_expected=1600889167888
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/url-classifier-skip-urls/changeset%3F_expected=1606870304609 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/url-classifier-skip-urls/changeset%3F_expected=1606870304609)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/url-classifier-skip-urls/changeset%3F_expected=1606870304609
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30 ](https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30)
+* URL: https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/except-flash-digest256/1604686195 ](https://tracking-protection.cdn.mozilla.net/except-flash-digest256/1604686195)
+* URL: https://tracking-protection.cdn.mozilla.net/except-flash-digest256/1604686195
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/social-tracking-protection-twitter-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/social-tracking-protection-twitter-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/social-tracking-protection-twitter-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
 
@@ -393,7 +393,7 @@ Ensure that all failures in resource allocation place the system into a safe pos
 
 The site is only served under HTTP and not HTTPS.
 
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: ``
 
@@ -426,37 +426,37 @@ Configure your web or application server to use SSL (https).
 
 X-Frame-Options header is not included in the HTTP response to protect against 'ClickJacking' attacks.
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/login.jsp ](http://localhost:8080/bodgeit/login.jsp)
+* URL: http://localhost:8080/bodgeit/login.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=3 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=3)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=3
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=6 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=6)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=6
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=7 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=7)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=7
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/search.jsp ](http://localhost:8080/bodgeit/search.jsp)
+* URL: http://localhost:8080/bodgeit/search.jsp
   * Method: `GET`
   * Evidence: ``
 
@@ -496,40 +496,40 @@ CSRF attacks are effective in a number of situations, including:
 
 CSRF has primarily been used to perform an action against a target site using the victim's privileges, but recent techniques have been discovered to disclose information by gaining access to the response. The risk of information disclosure is dramatically increased when the target site is vulnerable to XSS, because XSS can be used as a platform for CSRF, allowing the attack to operate within the bounds of the same-origin policy.
 
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/login.jsp ](http://localhost:8080/bodgeit/login.jsp)
+* URL: http://localhost:8080/bodgeit/login.jsp
   * Method: `GET`
   * Evidence: `<form method="POST">`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=1 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=1)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=1
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=10 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=10)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=10
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=19 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=19)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=19
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=2 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=2)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=2
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=22 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=22)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=22
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=3 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=3)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=3
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=31 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=31)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=31
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=4 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=4)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=4
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=7 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=7)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=7
   * Method: `GET`
   * Evidence: `<form action="basket.jsp" method="post">`
-* URL: [ http://localhost:8080/bodgeit/search.jsp ](http://localhost:8080/bodgeit/search.jsp)
+* URL: http://localhost:8080/bodgeit/search.jsp
   * Method: `GET`
   * Evidence: `<FORM name='query' method='GET'>`
 
@@ -582,10 +582,10 @@ Check the HTTP Referer header to see if the request originated from an expected 
 
 Full description
 
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=Your+attack ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=Your+attack)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=Your+attack
   * Method: `GET`
   * Evidence: `Evidence`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=Your+attack ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=Your+attack)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=Your+attack
   * Method: `GET`
   * Evidence: `Evidence`
 
@@ -613,13 +613,13 @@ The solution
 
 Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page — covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
 
@@ -657,7 +657,7 @@ Ensure that your web server, application server, load balancer, etc. is configur
 
 A cookie has been set without the HttpOnly flag, which means that the cookie can be accessed by JavaScript. If a malicious script can be run on this page then the cookie will be accessible and can be transmitted to another site. If this is a session cookie then session hijacking may be possible.
 
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: `Set-Cookie: b_id`
 
@@ -689,40 +689,40 @@ Ensure that the HttpOnly flag is set for all cookies.
 
 Repeated GET requests: drop a different cookie each time, followed by normal request with all cookies to stabilize session, compare responses against original baseline GET. This can reveal areas where cookie based authentication/attributes are not actually enforced.
 
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js ](http://localhost:8080/bodgeit/js)
+* URL: http://localhost:8080/bodgeit/js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js/ ](http://localhost:8080/bodgeit/js/)
+* URL: http://localhost:8080/bodgeit/js/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js/util.js ](http://localhost:8080/bodgeit/js/util.js)
+* URL: http://localhost:8080/bodgeit/js/util.js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/login.jsp ](http://localhost:8080/bodgeit/login.jsp)
+* URL: http://localhost:8080/bodgeit/login.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=16 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=16)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=16
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=4 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=4)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=4
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/score.jsp ](http://localhost:8080/bodgeit/score.jsp)
+* URL: http://localhost:8080/bodgeit/score.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/search.jsp ](http://localhost:8080/bodgeit/search.jsp)
+* URL: http://localhost:8080/bodgeit/search.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/style.css ](http://localhost:8080/bodgeit/style.css)
+* URL: http://localhost:8080/bodgeit/style.css
   * Method: `GET`
   * Evidence: ``
 
@@ -754,10 +754,10 @@ Instances: 12
 
 A cookie has been set without the SameSite attribute, which means that the cookie can be sent as a result of a 'cross-site' request. The SameSite attribute is an effective counter measure to cross-site request forgery, cross-site script inclusion, and timing attacks.
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: `Set-Cookie: JSESSIONID`
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: `Set-Cookie: b_id`
 
@@ -789,37 +789,37 @@ Ensure that the SameSite attribute is set to either 'lax' or ideally 'strict' fo
 
 Feature Policy Header is an added layer of security that helps to restrict from unauthorized access or usage of browser/client features by web resources. This policy ensures the user privacy by limiting or specifying the features of the browsers can be used by the web resources. Feature Policy provides a set of standard HTTP headers that allow website owners to limit which features of browsers can be used by the page such as camera, microphone, location, full screen etc.
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js/util.js ](http://localhost:8080/bodgeit/js/util.js)
+* URL: http://localhost:8080/bodgeit/js/util.js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/login.jsp ](http://localhost:8080/bodgeit/login.jsp)
+* URL: http://localhost:8080/bodgeit/login.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/search.jsp ](http://localhost:8080/bodgeit/search.jsp)
+* URL: http://localhost:8080/bodgeit/search.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/robots.txt ](http://localhost:8080/robots.txt)
+* URL: http://localhost:8080/robots.txt
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/sitemap.xml ](http://localhost:8080/sitemap.xml)
+* URL: http://localhost:8080/sitemap.xml
   * Method: `GET`
   * Evidence: ``
 
@@ -855,13 +855,13 @@ Ensure that your web server, application server, load balancer, etc. is configur
 
 The server returned a version banner string in the response content. Such information leaks may allow attackers to further target specific issues impacting the product and version in use.
 
-* URL: [ http://localhost:8080/bodgeit/js/ ](http://localhost:8080/bodgeit/js/)
+* URL: http://localhost:8080/bodgeit/js/
   * Method: `GET`
   * Evidence: `Tomcat/9.0.36`
-* URL: [ http://localhost:8080/robots.txt ](http://localhost:8080/robots.txt)
+* URL: http://localhost:8080/robots.txt
   * Method: `GET`
   * Evidence: `Tomcat/9.0.36`
-* URL: [ http://localhost:8080/sitemap.xml ](http://localhost:8080/sitemap.xml)
+* URL: http://localhost:8080/sitemap.xml
   * Method: `GET`
   * Evidence: `Tomcat/9.0.36`
 
@@ -895,31 +895,31 @@ Under Apache this is done via the "ServerSignature" and "ServerTokens" directive
 
 The cache-control and pragma HTTP header have not been set properly or are missing allowing the browser and proxies to cache content.
 
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main
   * Method: `GET`
   * Evidence: `max-age=60`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main
   * Method: `GET`
   * Evidence: `max-age=60`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main
   * Method: `GET`
   * Evidence: `max-age=60`
-* URL: [ https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30 ](https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30)
+* URL: https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30
   * Method: `GET`
   * Evidence: `s-maxage=900,public`
-* URL: [ https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30 ](https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30)
+* URL: https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30
   * Method: `GET`
   * Evidence: `cache`
-* URL: [ https://spocs.getpocket.com/spocs ](https://spocs.getpocket.com/spocs)
+* URL: https://spocs.getpocket.com/spocs
   * Method: `POST`
   * Evidence: ``
 
@@ -951,31 +951,31 @@ Whenever possible ensure the cache-control HTTP header is set with no-cache, no-
 
 Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
 
@@ -1010,40 +1010,40 @@ If possible, ensure that the end user uses a standards-compliant and modern web 
 
 The web/application server is leaking version information via the "Server" HTTP response header. Access to such information may facilitate attackers identifying other vulnerabilities your web/application server is subject to.
 
-* URL: [ https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain ](https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain)
+* URL: https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain
   * Method: `GET`
   * Evidence: `AmazonS3`
-* URL: [ https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/ ](https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/)
+* URL: https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/
   * Method: `GET`
   * Evidence: `meinheld/1.0.2`
-* URL: [ https://snippets.cdn.mozilla.net/us-west/bundles-pregen/Firefox/en-gb/default.json ](https://snippets.cdn.mozilla.net/us-west/bundles-pregen/Firefox/en-gb/default.json)
+* URL: https://snippets.cdn.mozilla.net/us-west/bundles-pregen/Firefox/en-gb/default.json
   * Method: `GET`
   * Evidence: `AmazonS3`
-* URL: [ https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: `AmazonS3`
-* URL: [ https://tracking-protection.cdn.mozilla.net/allow-flashallow-digest256/1490633678 ](https://tracking-protection.cdn.mozilla.net/allow-flashallow-digest256/1490633678)
+* URL: https://tracking-protection.cdn.mozilla.net/allow-flashallow-digest256/1490633678
   * Method: `GET`
   * Evidence: `AmazonS3`
-* URL: [ https://tracking-protection.cdn.mozilla.net/analytics-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/analytics-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/analytics-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: `AmazonS3`
-* URL: [ https://tracking-protection.cdn.mozilla.net/block-flash-digest256/1604686195 ](https://tracking-protection.cdn.mozilla.net/block-flash-digest256/1604686195)
+* URL: https://tracking-protection.cdn.mozilla.net/block-flash-digest256/1604686195
   * Method: `GET`
   * Evidence: `AmazonS3`
-* URL: [ https://tracking-protection.cdn.mozilla.net/content-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/content-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/content-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: `AmazonS3`
-* URL: [ https://tracking-protection.cdn.mozilla.net/except-flashallow-digest256/1490633678 ](https://tracking-protection.cdn.mozilla.net/except-flashallow-digest256/1490633678)
+* URL: https://tracking-protection.cdn.mozilla.net/except-flashallow-digest256/1490633678
   * Method: `GET`
   * Evidence: `AmazonS3`
-* URL: [ https://tracking-protection.cdn.mozilla.net/google-trackwhite-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/google-trackwhite-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/google-trackwhite-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: `AmazonS3`
-* URL: [ https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: `AmazonS3`
-* URL: [ https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: `AmazonS3`
 
@@ -1078,37 +1078,37 @@ Ensure that your web server, application server, load balancer, etc. is configur
 
 HTTP Strict Transport Security (HSTS) is a web security policy mechanism whereby a web server declares that complying user agents (such as a web browser) are to interact with it using only secure HTTPS connections (i.e. HTTP layered over TLS/SSL). HSTS is an IETF standards track protocol and is specified in RFC 6797.
 
-* URL: [ https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain ](https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain)
+* URL: https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30 ](https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30)
+* URL: https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://snippets.cdn.mozilla.net/us-west/bundles-pregen/Firefox/en-gb/default.json ](https://snippets.cdn.mozilla.net/us-west/bundles-pregen/Firefox/en-gb/default.json)
+* URL: https://snippets.cdn.mozilla.net/us-west/bundles-pregen/Firefox/en-gb/default.json
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/allow-flashallow-digest256/1490633678 ](https://tracking-protection.cdn.mozilla.net/allow-flashallow-digest256/1490633678)
+* URL: https://tracking-protection.cdn.mozilla.net/allow-flashallow-digest256/1490633678
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/analytics-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/analytics-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/analytics-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/content-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/content-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/content-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/except-flashallow-digest256/1490633678 ](https://tracking-protection.cdn.mozilla.net/except-flashallow-digest256/1490633678)
+* URL: https://tracking-protection.cdn.mozilla.net/except-flashallow-digest256/1490633678
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/google-trackwhite-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/google-trackwhite-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/google-trackwhite-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
 
@@ -1144,7 +1144,7 @@ Ensure that your web server, application server, load balancer, etc. is configur
 
 The server is leaking information pertaining to backend systems (such as hostnames or IP addresses). Armed with this information an attacker may be able to attack other systems or more directly/efficiently attack those systems.
 
-* URL: [ https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/ ](https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/)
+* URL: https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/
   * Method: `GET`
   * Evidence: `frankfurt/snippets-prod/snippets-prod-b8ddb66d4-lbfmn`
 
@@ -1174,67 +1174,67 @@ Ensure that your web server, application server, load balancer, etc. is configur
 
 The Anti-MIME-Sniffing header X-Content-Type-Options was not set to 'nosniff'. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js/util.js ](http://localhost:8080/bodgeit/js/util.js)
+* URL: http://localhost:8080/bodgeit/js/util.js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/login.jsp ](http://localhost:8080/bodgeit/login.jsp)
+* URL: http://localhost:8080/bodgeit/login.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=5
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Ftypeid=6 ](http://localhost:8080/bodgeit/product.jsp%3Ftypeid=6)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Ftypeid=6
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/search.jsp ](http://localhost:8080/bodgeit/search.jsp)
+* URL: http://localhost:8080/bodgeit/search.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/style.css ](http://localhost:8080/bodgeit/style.css)
+* URL: http://localhost:8080/bodgeit/style.css
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain ](https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain)
+* URL: https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30 ](https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30)
+* URL: https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://snippets.cdn.mozilla.net/us-west/bundles-pregen/Firefox/en-gb/default.json ](https://snippets.cdn.mozilla.net/us-west/bundles-pregen/Firefox/en-gb/default.json)
+* URL: https://snippets.cdn.mozilla.net/us-west/bundles-pregen/Firefox/en-gb/default.json
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/analytics-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/analytics-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/analytics-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/content-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/content-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/content-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/mozstd-trackwhite-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2 ](https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2)
+* URL: https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2
   * Method: `POST`
   * Evidence: ``
-* URL: [ https://spocs.getpocket.com/spocs ](https://spocs.getpocket.com/spocs)
+* URL: https://spocs.getpocket.com/spocs
   * Method: `POST`
   * Evidence: ``
 
@@ -1268,40 +1268,40 @@ If possible, ensure that the end user uses a standards-compliant and modern web 
 
 Base64 encoded data was disclosed by the application/web server. Note: in the interests of performance not all base64 strings in the response were analyzed individually, the entire response should be looked at by the analyst/security team/developer(s).
 
-* URL: [ https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain ](https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain)
+* URL: https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain
   * Method: `GET`
   * Evidence: `vSu8ryMqbQZt--Ff5gyl0VVWvg0y1fnRg0HMMokqc-cA71kKb5CHeQ==`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929
   * Method: `GET`
   * Evidence: `r6Ozx8628T4ETCFoHvBXfPVk49iHNJyedIvbHi7vrF4uMHo5gbRZXw==`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566
   * Method: `GET`
   * Evidence: `qZrRqhZlDM874uTAcZbQifH24kJ_66mFAlNeShugbo4uaWmgEjOVEg==`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726
   * Method: `GET`
   * Evidence: `KvBUQYocrL61GFdAJk9I_NqrdThkWJ2cobUvK5EHjeae0FzeuSJ_yQ==`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main
   * Method: `GET`
   * Evidence: `0cW0XigylB3Fu5T1zl-2l05mrUoCueOIoBIfL7oihnN37xDqu6-cOQ==`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main
   * Method: `GET`
   * Evidence: `aOL0yhZSPrQnXrS3NNpypD1S7zLjPLzppao71Rzo0Hvu30p0SluUhw==`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main
   * Method: `GET`
   * Evidence: `qzMcAKGhOJCf-GxYVGJF8HdMcGgpC-P2XDxz8hznkHbto4XV5vrjvw==`
-* URL: [ https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30 ](https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30)
+* URL: https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30
   * Method: `GET`
   * Evidence: `LIBiz3Q0guGUFhRtvVaaJ-oUkDh9plsnMKJpEgoUM_FPoJpfIkTJDg==`
-* URL: [ https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/ ](https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/)
+* URL: https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/
   * Method: `GET`
   * Evidence: `NEOdkBWTdPhV7-VbsKQGmmuLMttJystaaEPaSnYCB0IZ94EjQBGZNg==`
-* URL: [ https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: `uB6l98o8fsdvR17nWc1sPGtxEpv5Juk8MLqBY-uHOVy72p7UJmJCAA==`
-* URL: [ https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: `eOcrj1riEpnZwuby23axDNF3ripePYYnK-g3Bpl0Y2Py4dHRfNk5Ng==`
-* URL: [ https://spocs.getpocket.com/spocs ](https://spocs.getpocket.com/spocs)
+* URL: https://spocs.getpocket.com/spocs
   * Method: `POST`
   * Evidence: `net/Advertisers/c72db510aff7441c8045b71c623c4065`
 
@@ -1335,7 +1335,7 @@ This check identifies responses where the HTTP Content-Type header declares a ch
 
 An attacker could manipulate content on the page to be interpreted in an encoding of their choice. For example, if an attacker can control content at the beginning of the page, they could inject script using UTF-7 encoded text and manipulate some browsers into interpreting that text.
 
-* URL: [ https://aus5.mozilla.org/update/3/SystemAddons/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/update.xml ](https://aus5.mozilla.org/update/3/SystemAddons/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/update.xml)
+* URL: https://aus5.mozilla.org/update/3/SystemAddons/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/update.xml
   * Method: `GET`
   * Evidence: ``
 
@@ -1367,13 +1367,13 @@ Force UTF-8 for all text content in both the HTTP header and meta tags in HTML o
 
 Repeated GET requests: drop a different cookie each time, followed by normal request with all cookies to stabilize session, compare responses against original baseline GET. This can reveal areas where cookie based authentication/attributes are not actually enforced.
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/admin.jsp ](http://localhost:8080/bodgeit/admin.jsp)
+* URL: http://localhost:8080/bodgeit/admin.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
 
@@ -1405,58 +1405,58 @@ Instances: 3
 
 The response appears to contain suspicious comments which may help an attacker. Note: Matches made within script blocks or files are against the entire content not only comments.
 
-* URL: [ http://localhost:8080/bodgeit/js/util.js ](http://localhost:8080/bodgeit/js/util.js)
+* URL: http://localhost:8080/bodgeit/js/util.js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js/util.js ](http://localhost:8080/bodgeit/js/util.js)
+* URL: http://localhost:8080/bodgeit/js/util.js
   * Method: `GET`
   * Evidence: `from`
-* URL: [ http://localhost:8080/bodgeit/js/util.js ](http://localhost:8080/bodgeit/js/util.js)
+* URL: http://localhost:8080/bodgeit/js/util.js
   * Method: `GET`
   * Evidence: `query`
-* URL: [ http://localhost:8080/bodgeit/style.css ](http://localhost:8080/bodgeit/style.css)
+* URL: http://localhost:8080/bodgeit/style.css
   * Method: `GET`
   * Evidence: `from`
-* URL: [ http://localhost:8080/bodgeit/style.css ](http://localhost:8080/bodgeit/style.css)
+* URL: http://localhost:8080/bodgeit/style.css
   * Method: `GET`
   * Evidence: `query`
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: `admin`
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: `admin`
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: `admin`
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: `admin`
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: `admin`
-* URL: [ http://localhost:8080/bodgeit/js ](http://localhost:8080/bodgeit/js)
+* URL: http://localhost:8080/bodgeit/js
   * Method: `GET`
   * Evidence: `admin`
-* URL: [ http://localhost:8080/bodgeit/js/util.js ](http://localhost:8080/bodgeit/js/util.js)
+* URL: http://localhost:8080/bodgeit/js/util.js
   * Method: `GET`
   * Evidence: `admin`
-* URL: [ http://localhost:8080/bodgeit/style.css ](http://localhost:8080/bodgeit/style.css)
+* URL: http://localhost:8080/bodgeit/style.css
   * Method: `GET`
   * Evidence: `admin`
-* URL: [ http://localhost:8080/robots.txt ](http://localhost:8080/robots.txt)
+* URL: http://localhost:8080/robots.txt
   * Method: `GET`
   * Evidence: `admin`
-* URL: [ http://localhost:8080/sitemap.xml ](http://localhost:8080/sitemap.xml)
+* URL: http://localhost:8080/sitemap.xml
   * Method: `GET`
   * Evidence: `admin`
 
@@ -1486,16 +1486,16 @@ Remove all comments that return information that may help an attacker and fix an
 
 Cookies can be scoped by domain or path. This check is only concerned with domain scope.The domain scope applied to a cookie determines which domains can access it. For example, a cookie can be scoped strictly to a subdomain e.g. www.nottrusted.com, or loosely scoped to a parent domain e.g. nottrusted.com. In the latter case, any subdomain of nottrusted.com can access the cookie. Loosely scoped cookies are common in mega-applications like google.com and live.com. Cookies set from a subdomain like app.foo.bar are transmitted only to that domain by the browser. However, cookies scoped to a parent-level domain may be transmitted to the parent, or any subdomain of the parent.
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/basket.jsp ](http://localhost:8080/bodgeit/basket.jsp)
+* URL: http://localhost:8080/bodgeit/basket.jsp
   * Method: `GET`
   * Evidence: ``
 
@@ -1529,40 +1529,40 @@ Always scope cookies to a FQDN (Fully Qualified Domain Name).
 
 The application appears to be a modern web application. If you need to explore it automatically then the Ajax Spider may well be more effective than the standard one.
 
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=1 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=1)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=1
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=10 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=10)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=10
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=15 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=15)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=15
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=19 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=19)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=19
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=2 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=2)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=2
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=22 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=22)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=22
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=28 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=28)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=28
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=3 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=3)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=3
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=31 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=31)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=31
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=4 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=4)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=4
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=5 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=5)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=5
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=7 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=7)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=7
   * Method: `GET`
   * Evidence: `<a href="#" onclick="decQuantity();"><img src="images/130.png" alt="Decrease quantity in basket" border="0"></a>`
 
@@ -1588,13 +1588,13 @@ This is an informational alert and so no changes are required.
 
 The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.
 
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: `302`
-* URL: [ http://localhost:8080/bodgeit/js ](http://localhost:8080/bodgeit/js)
+* URL: http://localhost:8080/bodgeit/js
   * Method: `GET`
   * Evidence: `302`
-* URL: [ https://location.services.mozilla.com/v1/country%3Fkey=7e40f68c-7938-4c5d-9f95-e61647c213eb ](https://location.services.mozilla.com/v1/country%3Fkey=7e40f68c-7938-4c5d-9f95-e61647c213eb)
+* URL: https://location.services.mozilla.com/v1/country%3Fkey=7e40f68c-7938-4c5d-9f95-e61647c213eb
   * Method: `GET`
   * Evidence: `no-store`
 
@@ -1639,37 +1639,37 @@ It must have a status code that is defined as cacheable by default (200, 203, 20
 
 The content was retrieved from a shared cache. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where caching servers such as "proxy" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance. 
 
-* URL: [ https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain ](https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain)
+* URL: https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain
   * Method: `GET`
   * Evidence: `Hit from cloudfront`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929
   * Method: `GET`
   * Evidence: `Hit from cloudfront`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566
   * Method: `GET`
   * Evidence: `Hit from cloudfront`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726
   * Method: `GET`
   * Evidence: `Hit from cloudfront`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main
   * Method: `GET`
   * Evidence: `Hit from cloudfront`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main
   * Method: `GET`
   * Evidence: `Hit from cloudfront`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main
   * Method: `GET`
   * Evidence: `Hit from cloudfront`
-* URL: [ https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30 ](https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30)
+* URL: https://getpocket.cdn.mozilla.net/v3/firefox/global-recs%3Fversion=3&consumer_key=40249-e88c401e1b1f2242d9e441c4&locale_lang=en-GB&region=GB&count=30
   * Method: `GET`
   * Evidence: `Age: 143`
-* URL: [ https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/ ](https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/)
+* URL: https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/
   * Method: `GET`
   * Evidence: `Hit from cloudfront`
-* URL: [ https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: `Hit from cloudfront`
-* URL: [ https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: `Hit from cloudfront`
 
@@ -1703,67 +1703,67 @@ This configuration directs both HTTP 1.0 and HTTP 1.1 compliant caching servers 
 
 The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users.  If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where "shared" caching servers such as "proxy" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/about.jsp ](http://localhost:8080/bodgeit/about.jsp)
+* URL: http://localhost:8080/bodgeit/about.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js/util.js ](http://localhost:8080/bodgeit/js/util.js)
+* URL: http://localhost:8080/bodgeit/js/util.js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/login.jsp ](http://localhost:8080/bodgeit/login.jsp)
+* URL: http://localhost:8080/bodgeit/login.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/style.css ](http://localhost:8080/bodgeit/style.css)
+* URL: http://localhost:8080/bodgeit/style.css
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/robots.txt ](http://localhost:8080/robots.txt)
+* URL: http://localhost:8080/robots.txt
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/sitemap.xml ](http://localhost:8080/sitemap.xml)
+* URL: http://localhost:8080/sitemap.xml
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain ](https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain)
+* URL: https://content-signature-2.cdn.mozilla.net/chains/remote-settings.content-signature.mozilla.org-2021-05-22-15-04-15.chain
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr-fxa/changeset%3F_expected=1614634069929
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/cfr/changeset%3F_expected=1618847843566
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr&bucket=main
   * Method: `GET`
   * Evidence: `max-age=60`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=cfr-fxa&bucket=main
   * Method: `GET`
   * Evidence: `max-age=60`
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main ](https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/records%3Fcollection=message-groups&bucket=main
   * Method: `GET`
   * Evidence: `max-age=60`
-* URL: [ https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/ ](https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/)
+* URL: https://snippets.cdn.mozilla.net/6/Firefox/87.0/20210318103112/Darwin_x86_64-gcc3/en-GB/release/Darwin%252019.6.0/default/default/
   * Method: `GET`
   * Evidence: `max-age=86400`
-* URL: [ https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/ads-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441 ](https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441)
+* URL: https://tracking-protection.cdn.mozilla.net/social-track-digest256/87.0/1614184441
   * Method: `GET`
   * Evidence: ``
-* URL: [ https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2 ](https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2)
+* URL: https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2
   * Method: `POST`
   * Evidence: ``
-* URL: [ https://spocs.getpocket.com/spocs ](https://spocs.getpocket.com/spocs)
+* URL: https://spocs.getpocket.com/spocs
   * Method: `POST`
   * Evidence: ``
 
@@ -1801,25 +1801,25 @@ This configuration directs both HTTP 1.0 and HTTP 1.1 compliant caching servers 
 
 A timestamp was disclosed by the application/web server - Unix
 
-* URL: [ https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726 ](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726)
+* URL: https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/message-groups/changeset%3F_expected=1595616291726
   * Method: `GET`
   * Evidence: `86400000`
-* URL: [ https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2 ](https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2)
+* URL: https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2
   * Method: `POST`
   * Evidence: `1490633678`
-* URL: [ https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2 ](https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2)
+* URL: https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2
   * Method: `POST`
   * Evidence: `1517935265`
-* URL: [ https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2 ](https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2)
+* URL: https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2
   * Method: `POST`
   * Evidence: `1604686195`
-* URL: [ https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2 ](https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2)
+* URL: https://shavar.services.mozilla.com/downloads%3Fclient=navclient-auto-ffox&appver=87.0&pver=2.2
   * Method: `POST`
   * Evidence: `1614184441`
-* URL: [ https://spocs.getpocket.com/spocs ](https://spocs.getpocket.com/spocs)
+* URL: https://spocs.getpocket.com/spocs
   * Method: `POST`
   * Evidence: `12733833`
-* URL: [ https://spocs.getpocket.com/spocs ](https://spocs.getpocket.com/spocs)
+* URL: https://spocs.getpocket.com/spocs
   * Method: `POST`
   * Evidence: `20958798`
 
@@ -1851,130 +1851,130 @@ Manually confirm that the timestamp data is not sensitive, and that the data can
 
 Check for differences in response based on fuzzed User Agent (eg. mobile sites, access as a Search Engine Crawler). Compares the response statuscode and the hashcode of the response body with the original response.
 
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit ](http://localhost:8080/bodgeit)
+* URL: http://localhost:8080/bodgeit
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/admin.jsp ](http://localhost:8080/bodgeit/admin.jsp)
+* URL: http://localhost:8080/bodgeit/admin.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/admin.jsp ](http://localhost:8080/bodgeit/admin.jsp)
+* URL: http://localhost:8080/bodgeit/admin.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/admin.jsp ](http://localhost:8080/bodgeit/admin.jsp)
+* URL: http://localhost:8080/bodgeit/admin.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/admin.jsp ](http://localhost:8080/bodgeit/admin.jsp)
+* URL: http://localhost:8080/bodgeit/admin.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/admin.jsp ](http://localhost:8080/bodgeit/admin.jsp)
+* URL: http://localhost:8080/bodgeit/admin.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/admin.jsp ](http://localhost:8080/bodgeit/admin.jsp)
+* URL: http://localhost:8080/bodgeit/admin.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/admin.jsp ](http://localhost:8080/bodgeit/admin.jsp)
+* URL: http://localhost:8080/bodgeit/admin.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/contact.jsp ](http://localhost:8080/bodgeit/contact.jsp)
+* URL: http://localhost:8080/bodgeit/contact.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/home.jsp ](http://localhost:8080/bodgeit/home.jsp)
+* URL: http://localhost:8080/bodgeit/home.jsp
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js ](http://localhost:8080/bodgeit/js)
+* URL: http://localhost:8080/bodgeit/js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js ](http://localhost:8080/bodgeit/js)
+* URL: http://localhost:8080/bodgeit/js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js ](http://localhost:8080/bodgeit/js)
+* URL: http://localhost:8080/bodgeit/js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js ](http://localhost:8080/bodgeit/js)
+* URL: http://localhost:8080/bodgeit/js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js ](http://localhost:8080/bodgeit/js)
+* URL: http://localhost:8080/bodgeit/js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js ](http://localhost:8080/bodgeit/js)
+* URL: http://localhost:8080/bodgeit/js
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/js ](http://localhost:8080/bodgeit/js)
+* URL: http://localhost:8080/bodgeit/js
   * Method: `GET`
   * Evidence: ``
 
@@ -2002,34 +2002,34 @@ Instances: 42
 
 This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
 
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=10 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=10)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=10
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=10 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=10)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=10
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=15 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=15)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=15
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=16 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=16)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=16
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=16 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=16)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=16
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=19 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=19)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=19
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=22 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=22)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=22
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=28 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=28)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=28
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=31 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=31)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=31
   * Method: `GET`
   * Evidence: ``
-* URL: [ http://localhost:8080/bodgeit/product.jsp%3Fprodid=32 ](http://localhost:8080/bodgeit/product.jsp%3Fprodid=32)
+* URL: http://localhost:8080/bodgeit/product.jsp%3Fprodid=32
   * Method: `GET`
   * Evidence: ``
 
@@ -2061,7 +2061,7 @@ Validate all input and sanitize output it before writing to any HTML attributes.
 
 
 
-* URL: [ http://localhost:8080/bodgeit/ ](http://localhost:8080/bodgeit/)
+* URL: http://localhost:8080/bodgeit/
   * Method: `GET`
   * Evidence: ``
 
